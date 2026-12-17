@@ -1,0 +1,7 @@
+<map id="rag_pipeline.telemetry._mark_failed" name="rag_pipeline.telemetry._mark_failed">
+<area shape="rect" id="Node000001" title=" " alt="" coords="295,23,445,64"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1telemetry.html#a6650a5a531674b030ab2a3f8e852157c" title="The rag.query span around one user query." alt="" coords="5,5,247,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="276,34,247,33,247,28,282,34"/>
+<area shape="rect" id="Node000003" href="$namespacerag__pipeline_1_1telemetry.html#aa47815d1e13853b6b8da1f7452e87c03" title="A child span for one logical stage, tagged with rag.stage." alt="" coords="17,55,235,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="276,53,235,59,235,54,282,52"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="rag_pipeline.telemetry.execution_span" name="rag_pipeline.telemetry.execution_span">
+<area shape="rect" id="Node000001" title="The rag.query span around one user query." alt="" coords="5,46,247,72"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1telemetry.html#aca342ebd72a9349073aeb6f381543a9b" title=" " alt="" coords="316,5,466,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="233,43,304,36,298,38,234,48"/>
+<area shape="rect" id="Node000003" href="$namespacerag__pipeline_1_1telemetry.html#a7e289d2645f46979ccfa3ff8ae3c7b1c" title=" " alt="" coords="295,71,488,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="238,70,282,77,276,78,238,75"/>
+</map>

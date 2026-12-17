@@ -1,0 +1,20 @@
+<map id="rag_diagnostic.ui_api.timestamp" name="rag_diagnostic.ui_api.timestamp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="967,97,1175,122"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#aa3f42a231c2d7d83f3b18976fd9ecd49" title=" " alt="" coords="726,89,919,130"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="948,110,919,112,919,107,954,109"/>
+<area shape="rect" id="Node000003" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#a644d738347b4a4e3d8836cbce5803357" title=" " alt="" coords="246,5,438,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="770,82,726,63,678,47,617,35,554,28,439,24,438,19,554,23,617,30,679,42,728,58,775,82"/>
+<area shape="rect" id="Node000005" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#ab124f50c0c318530816cb160cbcc15b2" title=" " alt="" coords="486,56,678,97"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="708,94,679,92,679,87,714,94"/>
+<area shape="rect" id="Node000006" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#ae45ceb678419ea9d8a87c6e40e0204cb" title=" " alt="" coords="486,121,678,162"/>
+<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="708,125,679,131,678,126,713,124"/>
+<area shape="rect" id="Node000007" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#a861ed75a0aa5b217838f3477ae1ba4ba" title=" " alt="" coords="486,187,678,227"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="766,136,679,176,646,189,645,183,677,171,761,137"/>
+<area shape="rect" id="Node000004" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#abc620d2085be1f097b3fe6f4c4a1c0f4" title=" " alt="" coords="5,63,198,103"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="237,52,191,64,189,60,241,49"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="468,53,439,49,438,43,474,53"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="469,80,198,84,198,79,472,76"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="484,185,183,107,184,101,488,180"/>
+<area shape="rect" id="Node000008" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#a23c26bd868b921a795f79385e1976f92" title=" " alt="" coords="246,187,438,227"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="468,207,439,210,438,204,473,207"/>
+</map>

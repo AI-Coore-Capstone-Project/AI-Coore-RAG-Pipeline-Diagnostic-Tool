@@ -1,0 +1,10 @@
+<map id="rag_pipeline.chunk_fragmentation_demo.main" name="rag_pipeline.chunk_fragmentation_demo.main">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,53,184,94"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="52,52,50,43,57,34,72,28,95,26,119,29,135,37,130,38,118,34,94,31,73,33,60,38,55,44,57,52"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1chunk__fragmentation__demo.html#a803efb394b75a616ad851eaddcbbb67e" title=" " alt="" coords="232,5,409,61"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,55,219,51,214,52,185,60"/>
+<area shape="rect" id="Node000003" href="$namespacerag__pipeline_1_1chunk__fragmentation__demo.html#ab4d1042f6bb5cd0ef10b0fc8eca4c7dc" title="Execute both variants through normal generation and check the recorded traces." alt="" coords="236,85,404,141"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="184,86,224,95,218,96,184,92"/>
+<area shape="rect" id="Node000004" href="$namespacerag__pipeline_1_1chunk__fragmentation__demo.html#a4d9c7f1129f824128ef58cd30c7dc462" title="Check the intervention against observed telemetry, without scoring the answer." alt="" coords="457,85,607,141"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="405,111,444,113,439,113,405,116"/>
+</map>

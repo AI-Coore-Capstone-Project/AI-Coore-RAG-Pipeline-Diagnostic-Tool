@@ -1,0 +1,27 @@
+<map id="rag_otel_adapter.normalize" name="rag_otel_adapter.normalize">
+<area shape="rect" id="Node000001" title="Map OTLP/JSON export requests to one execution record per rag.query span." alt="" coords="5,132,182,157"/>
+<area shape="rect" id="Node000002" href="$namespacerag__otel__adapter.html#ab707b0d9a76848f3006d4a610525ffd4" title=" " alt="" coords="230,87,413,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,128,217,123,212,126,177,133"/>
+<area shape="rect" id="Node000009" href="$namespacerag__otel__adapter.html#ac2ef2ef4572f2cf92bf4fec8370342f2" title=" " alt="" coords="240,160,403,185"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="182,152,227,160,221,161,182,158"/>
+<area shape="rect" id="Node000003" href="$namespacerag__otel__adapter.html#a76bbaf60a4f95ad2cbfbe5d40a59000b" title=" " alt="" coords="468,78,635,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="413,98,455,97,450,98,414,103"/>
+<area shape="rect" id="Node000004" href="$namespacerag__otel__adapter.html#aa704819d01d0210c9b7a694669730a80" title=" " alt="" coords="690,5,874,46"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="599,75,691,51,696,50,600,80"/>
+<area shape="rect" id="Node000005" href="$namespacerag__otel__adapter.html#a08e4e48285bb14ccb3568a9a3ad9459d" title=" " alt="" coords="702,71,862,111"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="635,88,690,91,684,91,635,94"/>
+<area shape="rect" id="Node000006" href="$namespacerag__otel__adapter.html#a20888e45b4c81da8b0dd5327a3a8b7b8" title="Checks the evidence shapes in the producer contract." alt="" coords="922,71,1084,111"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="862,88,909,91,903,91,862,94"/>
+<area shape="rect" id="Node000007" href="$namespacerag__otel__adapter.html#a8136b1ff3ac8874335f7ce874e3a3358" title=" " alt="" coords="1317,71,1455,111"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1084,85,1132,84,1269,84,1304,88,1299,88,1269,90,1132,90,1085,91"/>
+<area shape="rect" id="Node000008" href="$namespacerag__otel__adapter.html#a4ca7c5d0857cb9aae7712f00a6dfaf24" title=" " alt="" coords="1132,99,1269,139"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="1084,100,1119,107,1114,107,1084,105"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="1269,106,1299,104,1304,103,1270,111"/>
+<area shape="rect" id="Node000010" href="$namespacerag__otel__adapter.html#ac6fd5521ddedf569da1ee12d0f440365" title=" " alt="" coords="461,160,642,185"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="403,170,448,172,443,173,404,175"/>
+<area shape="rect" id="Node000012" href="$namespacerag__otel__adapter.html#a99a93babdf7900de452545d52414a008" title="OTLP/JSON IDs are hex; protobuf&#45;to&#45;JSON tools sometimes emit base64." alt="" coords="469,209,634,234"/>
+<area shape="poly" id="edge13_Node000009_Node000012" title=" " alt="" coords="385,183,476,205,471,205,385,188"/>
+<area shape="rect" id="Node000011" href="$namespacerag__otel__adapter.html#ac8cfa1733eca1e52a48296f66671df1b" title=" " alt="" coords="708,160,856,201"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="643,173,695,177,690,177,643,178"/>
+<area shape="poly" id="edge12_Node000011_Node000011" title=" " alt="" coords="741,158,738,150,745,141,760,135,782,133,806,136,822,145,816,144,805,141,782,139,761,141,748,145,743,151,745,161"/>
+</map>

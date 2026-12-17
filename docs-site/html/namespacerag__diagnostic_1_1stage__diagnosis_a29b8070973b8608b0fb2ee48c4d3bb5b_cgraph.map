@@ -1,0 +1,24 @@
+<map id="rag_diagnostic.stage_diagnosis.diagnose_stages" name="rag_diagnostic.stage_diagnosis.diagnose_stages">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,63,191,103"/>
+<area shape="rect" id="Node000002" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a2145c617f8516a77aee132833d47797b" title=" " alt="" coords="239,5,391,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,60,225,48,222,52,179,64"/>
+<area shape="rect" id="Node000003" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#af4183a2b08e83c0c30765bdf121b1f9e" title=" " alt="" coords="697,113,839,154"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="191,87,683,125,680,130,191,93"/>
+<area shape="rect" id="Node000004" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a931795c149a5ee1599a145f9b600df4d" title=" " alt="" coords="244,219,386,259"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="128,101,275,208,270,210,127,106"/>
+<area shape="poly" id="edge12_Node000004_Node000003" title=" " alt="" coords="338,216,383,184,438,157,500,140,564,131,684,128,679,130,565,136,501,145,440,161,386,188,342,220"/>
+<area shape="rect" id="Node000005" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#ab507b21a0d3fd5373f8c356e3a6ef641" title=" " alt="" coords="450,171,610,227"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="385,223,437,216,432,218,387,228"/>
+<area shape="rect" id="Node000006" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#ac9d907728af768c22e212a3c83a34127" title="Link recorded boundaries to evidence the judge already cited." alt="" coords="456,251,603,307"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="385,249,443,262,438,263,386,255"/>
+<area shape="rect" id="Node000007" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a42b7fa7b79cf9d0cbb7d47e8cf3e117a" title=" " alt="" coords="697,321,839,362"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="340,257,386,290,412,305,440,316,501,332,565,341,627,345,684,347,679,348,626,350,564,346,500,337,438,322,410,310,383,294,340,263"/>
+<area shape="rect" id="Node000008" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a1cb64dc712ad606005745dfdeaa2fcf9" title="Verify observable prerequisites." alt="" coords="439,383,620,423"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="333,257,380,308,409,336,441,361,463,376,457,375,437,365,405,340,376,312,332,262"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="609,175,685,156,680,158,611,180"/>
+<area shape="poly" id="edge9_Node000008_Node000007" title=" " alt="" coords="611,379,679,364,685,363,612,385"/>
+<area shape="rect" id="Node000009" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a0d2ef764f63abacea35b671e7ec15b40" title=" " alt="" coords="668,387,868,427"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="621,402,655,405,650,405,621,407"/>
+<area shape="rect" id="Node000010" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a24d1648e26305b54754dcd4d09d0ab46" title=" " alt="" coords="697,452,839,493"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="603,421,685,448,679,447,602,427"/>
+</map>

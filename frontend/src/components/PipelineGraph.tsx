@@ -1,5 +1,10 @@
 "use client";
-
+/**
+ * Displays an interactive pipeline graph using React Flow.
+ * Shows stage status, duration, selection, and primary fault attribution.
+ *
+ * @module
+ */
 import { useMemo } from "react";
 import {
   ReactFlow,
@@ -11,30 +16,70 @@ import {
   type Edge,
 } from "@xyflow/react";
 
+/** Describes an observed pipeline stage shown in the graph. */
 type PipelineNode = {
+  /** Unique node identifier. */
   node_id: string;
+
+  /** Pipeline stage identifier. */
   stage: string;
+
+  /** Display name for the node. */
   label: string;
+
+  /** Recorded runtime status. */
   status: string;
+
+  /** Duration in milliseconds, or null when unavailable. */
   duration_ms: number | null;
 };
 
+/** Describes a connection between two pipeline nodes. */
 type PipelineEdge = {
+  /** Starting node identifier. */
   from: string;
+
+  /** Destination node identifier. */
   to: string;
+
+  /** Connection category; currently not used to style the edge. */
   kind: string;
 };
 
+/** Properties used to render and interact with the pipeline graph. */
 type Props = {
+  /** Observed nodes and connections to display. */
   graph: {
+    /** Pipeline nodes, positioned in their supplied array order. */
     nodes: PipelineNode[];
+
+    /** Connections between the nodes. */
     edges: PipelineEdge[];
   };
+
+  /** Identifier of the currently selected node. */
   selectedNodeId: string;
+
+  /** Diagnosed primary stage whose matching nodes are marked. */
   primaryStage: string;
+
+  /** Callback receiving the identifier of a clicked node. */
   onSelectNode: (nodeId: string) => void;
 };
-
+/**
+ * Renders pipeline nodes and directed connections in a horizontal layout.
+ *
+ * Highlights the selected node and labels nodes matching the diagnosed
+ * primary stage. Supports node selection, panning, and zooming while
+ * disabling graph editing.
+ *
+ * @param props - Graph data and interaction settings.
+ * @param props.graph - Pipeline nodes and connections.
+ * @param props.selectedNodeId - Identifier of the selected node.
+ * @param props.primaryStage - Primary diagnosed stage to mark.
+ * @param props.onSelectNode - Callback invoked when a node is clicked.
+ * @returns The interactive pipeline graph.
+ */
 export default function PipelineGraph({
   graph,
   selectedNodeId,

@@ -1,0 +1,17 @@
+<map id="rag_diagnostic.judge.LLMJudge.evaluate_trace" name="rag_diagnostic.judge.LLMJudge.evaluate_trace">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,153,263,194"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1adapter_1_1_pipeline_adapter.html#af48e96da88ae384c40aa336419a82785" title="Resolved non&#45;secret settings, model/prompt identity and target code revision." alt="" coords="350,5,551,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,151,225,103,266,78,310,57,337,48,333,51,312,61,269,83,228,108,163,155"/>
+<area shape="rect" id="Node000003" href="$classrag__diagnostic_1_1adapters_1_1open__ragbench_1_1_open_r_a_g_bench_adapter.html#ad3d4182b893c0bd19d1f884cdae13d85" title="Resolved non&#45;secret settings, model/prompt identity and target code revision." alt="" coords="311,71,590,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,150,310,120,343,114,338,117,311,126,206,155"/>
+<area shape="rect" id="Node000004" href="$classrag__diagnostic_1_1judge_1_1_judge.html#a338c3a91b57c4a0be66afca6e5e42581" title=" " alt="" coords="334,136,566,161"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="262,161,321,158,316,160,264,166"/>
+<area shape="rect" id="Node000005" href="$classrag__diagnostic_1_1judge_1_1_l_l_m_judge.html#a0055a6edbcd4a706f02d7b7aaa98b4ca" title=" " alt="" coords="322,185,579,210"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="262,181,309,186,304,187,263,186"/>
+<area shape="rect" id="Node000006" href="$classrag__diagnostic_1_1judge_1_1_unavailable_judge.html#a22cf97507f54d12056544286ac415d04" title=" " alt="" coords="344,235,556,275"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="207,192,311,220,344,230,339,231,310,226,207,197"/>
+<area shape="rect" id="Node000007" href="$namespacerag__diagnostic_1_1judge.html#a32db99817a1c1363c29c28945eff1674" title="Serialize exactly the artifact view delivered to the model." alt="" coords="363,300,538,341"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="162,192,228,239,269,263,312,285,351,300,345,300,310,289,266,268,225,243,160,197"/>
+<area shape="rect" id="Node000008" href="$namespacerag__diagnostic_1_1judge.html#a5ee06a157d95c0930aa399187d0aef59" title="Split long context into contiguous, verbatim spans whose IDs are array indices." alt="" coords="638,300,824,341"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="538,318,625,320,620,320,539,323"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="rag_pipeline.pipeline.RAGPipeline.index" name="rag_pipeline.pipeline.RAGPipeline.index">
+<area shape="rect" id="Node000001" title="Build an index, optionally applying a controlled boundary inside a document." alt="" coords="5,112,258,137"/>
+<area shape="rect" id="Node000002" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#af0f0224017c3dd85e784cdca2ea38704" title=" " alt="" coords="306,5,527,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,108,305,56,332,50,327,52,307,62,167,113"/>
+<area shape="rect" id="Node000003" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#ab0406f0908ab650338b6ab25af0c71d1" title=" " alt="" coords="306,71,527,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="246,108,293,105,288,107,247,113"/>
+<area shape="rect" id="Node000005" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#ace23860d01560da7f97ce60a3503de8d" title=" " alt="" coords="306,136,527,177"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="251,135,293,142,288,143,252,140"/>
+<area shape="rect" id="Node000006" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a2465296e36effd99b6946640b227dc8d" title=" " alt="" coords="306,201,527,242"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="168,135,307,186,332,196,327,196,305,191,167,140"/>
+<area shape="rect" id="Node000004" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a0c8fb8da938c52578eaa899dc524a752" title=" " alt="" coords="575,71,796,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="527,88,562,91,557,91,528,94"/>
+</map>

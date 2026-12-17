@@ -1,0 +1,6 @@
+<map id="rag_pipeline.chunk_fragmentation_demo.run_experiment" name="rag_pipeline.chunk_fragmentation_demo.run_experiment">
+<area shape="rect" id="Node000001" title="Execute both variants through normal generation and check the recorded traces." alt="" coords="232,22,400,78"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1chunk__fragmentation__demo.html#a6bad10ae3b3a5bfa2612cfdd6bf6a999" title=" " alt="" coords="5,29,184,70"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,50,184,52,184,47,219,49"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="129,14,117,10,94,8,73,10,61,15,56,21,58,29,53,28,51,19,58,10,72,5,95,3,118,5,134,13"/>
+</map>

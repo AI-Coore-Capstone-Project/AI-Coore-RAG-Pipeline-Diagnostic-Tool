@@ -1,5 +1,12 @@
 "use client";
-
+/**
+ * Application connection page.
+ *
+ * Guides users through registering a service, configuring its
+ * OpenTelemetry exporter, and checking that telemetry arrives.
+ *
+ * @module
+ */
 import { Activity, ArrowRight, Cable, Check, Copy, Server, Terminal } from "lucide-react";
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
@@ -7,18 +14,38 @@ import ApiStatus from "@/components/ApiStatus";
 import { Badge, ConsolePage, Section, button, field, link, panel, primary } from "@/features/console/ui";
 import { useApi } from "@/hooks/use-api";
 import type { App } from "@/lib/api";
-
+/** Allowed format for service names during registration. */
 const SERVICE_PATTERN = /^[a-z0-9][a-z0-9._-]{0,127}$/;
+/** Instructions displayed when entering or validating a service name. */
 const SERVICE_HELP = "Use 1–128 lowercase letters, numbers, dots, underscores, or hyphens. Start with a letter or number.";
+/** Steps displayed in the application connection workflow. */
 const steps = [
   { id: "register", label: "Register service", icon: Server },
   { id: "configure", label: "Configure exporter", icon: Terminal },
   { id: "verify", label: "Verify telemetry", icon: Activity },
 ] as const;
+/** Available connection workflow steps. */
 type Step = (typeof steps)[number]["id"];
+/**
+ * Registration response containing the application, exporter
+ * environment settings, and span contract URL.
+ */
 type Registration = { app: App; env: Record<string, string>; span_contract_url: string };
+/**
+ * Checks whether an application is still awaiting its first trace.
+ *
+ * @param app - Registered application to check.
+ * @returns True when no trace receipt time is recorded.
+ */
 const waiting = (app: App) => !app.last_trace_at;
-
+/**
+ * Displays the application registration and connection workflow.
+ *
+ * Provides service validation, exporter settings, clipboard copying,
+ * and polling for the application's first received trace.
+ *
+ * @returns The application connection page.
+ */
 export default function RegisterAppPage() {
   const [service, setService] = useState("");
   const [environment, setEnvironment] = useState("staging");
@@ -33,7 +60,15 @@ export default function RegisterAppPage() {
   });
   const lastTrace = app.data?.last_trace_at;
   const settings = result && Object.entries(result.env).map(([key, value]) => `${key}=${value}`).join("\n");
-
+/**
+ * Validates the service name and submits application registration.
+ *
+ * Shows validation or request errors and opens exporter settings
+ * after successful registration.
+ *
+ * @param event - Registration form submission event.
+ * @returns A promise that resolves after submission handling finishes.
+ */
   async function register(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (registering) return;
@@ -64,7 +99,13 @@ export default function RegisterAppPage() {
       setRegistering(false);
     }
   }
-
+/**
+ * Copies the exporter environment settings to the clipboard.
+ *
+ * Updates the page with a success or failure message.
+ *
+ * @returns A promise that resolves after the copy attempt finishes.
+ */
   async function copySettings() {
     if (!settings) return;
     try {

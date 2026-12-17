@@ -1,0 +1,52 @@
+# Project information
+PROJECT_NAME           = "RAG Diagnostic Lab"
+PROJECT_BRIEF          = "Python backend and RAG pipeline documentation"
+OUTPUT_DIRECTORY       = docs-site
+OUTPUT_LANGUAGE        = English
+
+# Source files
+INPUT                  = backend/src
+FILE_PATTERNS          = *.py
+RECURSIVE              = YES
+INPUT_ENCODING         = UTF-8
+
+# Include classes and functions
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+# Python docstrings
+PYTHON_DOCSTRING       = NO
+
+# Show source code
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = YES
+REFERENCED_BY_RELATION  = YES
+REFERENCES_RELATION     = YES
+
+# HTML output only
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+GENERATE_XML           = NO
+GENERATE_RTF           = NO
+GENERATE_MAN           = NO
+
+# Navigation and search
+SEARCHENGINE           = YES
+GENERATE_TREEVIEW      = YES
+
+# Graphviz diagrams
+HAVE_DOT               = YES
+DOT_IMAGE_FORMAT       = svg
+CLASS_GRAPH            = YES
+COLLABORATION_GRAPH    = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+DOT_GRAPH_MAX_NODES    = 50
+
+# Warnings
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_LOGFILE           = doxygen-warnings.log

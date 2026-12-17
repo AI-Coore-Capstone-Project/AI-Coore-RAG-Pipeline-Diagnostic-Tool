@@ -1,3 +1,9 @@
+/**
+ * Shared layouts, navigation, styles, and display components
+ * for the RAG diagnostic dashboard.
+ *
+ * @module
+ */
 import { Activity, BarChart3, Cable, Layers, ListTree, Network } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -16,7 +22,17 @@ const navigation = [
   { href: "/spans", title: "Span inspector", icon: ListTree },
   { href: "/accuracy", title: "Diagnostic Accuracy", icon: BarChart3 },
 ] as const;
-
+/**
+ * Displays the dashboard layout, navigation, and page content.
+ *
+ * @param props - Page properties.
+ * @param props.active - Route to highlight in the navigation.
+ * @param props.title - Main page heading.
+ * @param props.description - Text explaining the page.
+ * @param props.actions - Optional page action buttons.
+ * @param props.children - Main page content.
+ * @returns The complete console page.
+ */
 export function ConsolePage({ active, title, description, actions, children }: {
   active: typeof navigation[number]["href"];
   title: string;
@@ -57,7 +73,16 @@ export function ConsolePage({ active, title, description, actions, children }: {
     </main>
   );
 }
-
+/**
+ * Groups related content in a titled panel.
+ *
+ * @param props - Section properties.
+ * @param props.title - Section heading.
+ * @param props.description - Optional section description.
+ * @param props.actions - Optional section controls.
+ * @param props.children - Content displayed inside the section.
+ * @returns The section panel.
+ */
 export function Section({ title, description, actions, children }: {
   title: string;
   description?: string;
@@ -77,7 +102,16 @@ export function Section({ title, description, actions, children }: {
     </section>
   );
 }
-
+/**
+ * Displays a metric value with a label and optional detail.
+ *
+ * @param props - Metric properties.
+ * @param props.label - Name of the metric.
+ * @param props.value - Value or content to display.
+ * @param props.detail - Optional explanation below the value.
+ * @param props.color - CSS class controlling the value's color.
+ * @returns The metric card.
+ */
 export function Metric({ label, value, detail, color = "text-cyan-200" }: {
   label: string; value: ReactNode; detail?: string; color?: string;
 }) {
@@ -89,7 +123,14 @@ export function Metric({ label, value, detail, color = "text-cyan-200" }: {
     </div>
   );
 }
-
+/**
+ * Displays a message when a section has no data.
+ *
+ * @param props - Component properties.
+ * @param props.title - Heading for the empty state.
+ * @param props.children - Supporting message or content.
+ * @returns The empty-state display.
+ */
 export function Empty({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div className="rounded-xl border border-dashed border-slate-700 bg-slate-950/45 px-5 py-8 text-center">
@@ -108,7 +149,14 @@ export const tones = {
   slate: { bar: "bg-slate-400", badge: "border-slate-600 bg-slate-800 text-slate-300" },
 };
 export type Tone = keyof typeof tones;
-
+/**
+ * Displays a small label using a selected color theme.
+ *
+ * @param props - Badge properties.
+ * @param props.tone - Color theme; defaults to slate.
+ * @param props.children - Content displayed inside the badge.
+ * @returns The styled badge.
+ */
 export function Badge({ tone = "slate", children }: { tone?: Tone; children: ReactNode }) {
   return <span className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-medium ${tones[tone].badge}`}>{children}</span>;
 }
@@ -117,7 +165,15 @@ type Meter = {
   id: string; label: string; value: number; formatted?: string;
   tone?: Tone; title?: string;
 };
-
+/**
+ * Displays selectable items with bars scaled to the largest value.
+ *
+ * @param props - Meter list properties.
+ * @param props.items - Items containing labels, values, and display options.
+ * @param props.active - Optional ID of the selected item.
+ * @param props.onSelect - Callback receiving the clicked item's ID.
+ * @returns The selectable meter list.
+ */
 export function MeterList({ items, active, onSelect }: {
   items: Meter[]; active?: string; onSelect: (id: string) => void;
 }) {
@@ -140,11 +196,22 @@ export function MeterList({ items, active, onSelect }: {
     </div>
   );
 }
-
+/**
+ * Replaces underscores with spaces for display.
+ *
+ * @param value - Text to format.
+ * @returns The text with underscores replaced by spaces.
+ */
 export function readable(value: string) {
   return value.replaceAll("_", " ");
 }
-
+/**
+ * Formats a duration supplied in milliseconds.
+ *
+ * @param value - Duration in milliseconds, or null or undefined.
+ * @returns Seconds for values of at least 1000 milliseconds,
+ * milliseconds for smaller values, or a dash when unavailable.
+ */
 export function duration(value: number | null | undefined) {
   if (value == null) return "—";
   if (value >= 1000) return `${(value / 1000).toFixed(2)} s`;

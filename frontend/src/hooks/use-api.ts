@@ -1,13 +1,42 @@
 "use client";
-
+/**
+ * Provides a React hook for loading API data, refreshing results,
+ * and optionally polling while a condition remains true.
+ *
+ * @module
+ */
 import { useCallback, useEffect, useState } from "react";
 import { api } from "@/lib/api";
 
+/**
+ * Configures polling for API requests.
+ *
+ * @typeParam T - Expected API response type.
+ */
 type PollOptions<T> = {
+  /** Delay between polling attempts in milliseconds; zero disables polling. */
   pollIntervalMs?: number;
+
+  /** Returns true when polling should continue after a successful response. */
   pollWhile?: (data: T) => boolean;
 };
-
+/**
+ * Loads API data and tracks its loading and error states.
+ *
+ * Cancels pending requests and clears polling timers when the
+ * dependencies change or the component unmounts. Failed requests
+ * retain previous data for the same path and may retry when
+ * polling is enabled.
+ *
+ * @typeParam T - Expected API response type.
+ * @param path - API path to request, or null to disable requests.
+ * @param options - Optional polling settings.
+ * @param options.pollIntervalMs - Delay between polling attempts.
+ * @param options.pollWhile - Determines whether successful responses
+ * should trigger another polling attempt.
+ * @returns An object containing data, an error message, a loading
+ * indicator, and a refresh function that starts a new request.
+ */
 export function useApi<T>(path: string | null, { pollIntervalMs = 0, pollWhile }: PollOptions<T> = {}) {
   const [result, setResult] = useState<{ path: string; version: number; data?: T; error?: string }>();
   const [version, setVersion] = useState(0);

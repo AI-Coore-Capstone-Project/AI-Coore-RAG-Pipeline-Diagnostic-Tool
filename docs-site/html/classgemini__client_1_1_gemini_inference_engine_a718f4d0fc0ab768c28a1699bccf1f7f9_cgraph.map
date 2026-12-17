@@ -1,0 +1,9 @@
+<map id="gemini_client.GeminiInferenceEngine._request" name="gemini_client.GeminiInferenceEngine._request">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,39,202,79"/>
+<area shape="rect" id="Node000002" href="$classgemini__client_1_1_gemini_inference_engine.html#a83bd4d4dc20a51ef302da176886b800a" title=" " alt="" coords="250,5,446,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,43,237,41,231,42,203,48"/>
+<area shape="rect" id="Node000004" href="$classgemini__client_1_1_gemini_inference_engine.html#aa31b1d12ccacc78ca77b22658f8cd6c0" title=" " alt="" coords="250,71,446,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="202,69,237,76,231,76,202,75"/>
+<area shape="rect" id="Node000003" href="$namespacegemini__client.html#adad8889ed60ec5a639526d5afb7db1c9" title=" " alt="" coords="494,5,626,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="446,23,481,25,475,26,447,28"/>
+</map>

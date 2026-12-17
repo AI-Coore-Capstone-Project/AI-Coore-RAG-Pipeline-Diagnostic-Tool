@@ -1,0 +1,9 @@
+<map id="rag_pipeline.pipeline.RAGPipeline.search" name="rag_pipeline.pipeline.RAGPipeline.search">
+<area shape="rect" id="Node000001" title="Run one embedding and vector lookup, using the requested probe cutoff." alt="" coords="5,46,266,72"/>
+<area shape="rect" id="Node000002" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#ab0406f0908ab650338b6ab25af0c71d1" title=" " alt="" coords="314,5,535,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="252,43,301,40,295,41,253,48"/>
+<area shape="rect" id="Node000004" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#ace23860d01560da7f97ce60a3503de8d" title=" " alt="" coords="314,71,535,111"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="257,70,301,77,295,77,257,75"/>
+<area shape="rect" id="Node000003" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a0c8fb8da938c52578eaa899dc524a752" title=" " alt="" coords="583,5,804,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="535,23,570,25,565,26,535,28"/>
+</map>

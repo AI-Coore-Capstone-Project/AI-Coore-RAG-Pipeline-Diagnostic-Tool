@@ -1,0 +1,5 @@
+<map id="rag_pipeline.chunk_fragmentation_demo.run_experiment" name="rag_pipeline.chunk_fragmentation_demo.run_experiment">
+<area shape="rect" id="Node000001" title="Execute both variants through normal generation and check the recorded traces." alt="" coords="5,5,174,61"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1chunk__fragmentation__demo.html#a4d9c7f1129f824128ef58cd30c7dc462" title="Check the intervention against observed telemetry, without scoring the answer." alt="" coords="222,5,372,61"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,31,209,33,204,33,174,36"/>
+</map>

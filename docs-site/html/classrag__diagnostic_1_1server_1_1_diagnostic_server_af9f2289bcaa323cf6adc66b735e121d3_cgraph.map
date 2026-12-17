@@ -1,0 +1,10 @@
+<map id="rag_diagnostic.server.DiagnosticServer.serve_forever" name="rag_diagnostic.server.DiagnosticServer.serve_forever">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,71,216,111"/>
+<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="62,70,60,61,68,52,85,46,111,44,138,46,156,54,151,56,137,52,110,49,86,51,71,56,65,62,67,70"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1server_1_1_diagnostic_server.html#a4cc372df4760800ccefd811bbea18a8d" title=" " alt="" coords="264,5,474,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,68,273,49,268,52,195,73"/>
+<area shape="rect" id="Node000003" href="$classrag__diagnostic_1_1server_1_1_diagnostic_server.html#a6c5177a0b05ed847c23503856aba5fd1" title=" " alt="" coords="264,71,474,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="216,88,250,90,245,92,217,94"/>
+<area shape="rect" id="Node000004" href="$classrag__diagnostic_1_1server_1_1_diagnostic_server.html#a4b06b4a3ac93313031e18cc298176d99" title=" " alt="" coords="264,136,474,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="194,109,273,131,268,132,194,115"/>
+</map>

@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['embedding_5fcomparison_0',['embedding_comparison',['../namespacerag__diagnostic_1_1boundary__comparisons.html#a31e4bdbc25f418c2b2e24474f83633bd',1,'rag_diagnostic::boundary_comparisons']]],
+  ['embedding_5fdimensions_1',['embedding_dimensions',['../classrag__pipeline_1_1index__telemetry_1_1_index_telemetry.html#ad9e6a38be7383969d528e77359af1a01',1,'rag_pipeline::index_telemetry::IndexTelemetry']]],
+  ['embedding_5ffield_2',['embedding_field',['../classrag__diagnostic_1_1mechanism__cases_1_1_scenario.html#aa36ee79af4436f52bdd063a415c835ab',1,'rag_diagnostic::mechanism_cases::Scenario']]],
+  ['embedding_5ffields_3',['EMBEDDING_FIELDS',['../namespacerag__diagnostic_1_1boundary__comparisons.html#a4c6743ec5413bc0dd666d776984aaa11',1,'rag_diagnostic::boundary_comparisons']]],
+  ['embedding_5fvalue_4',['embedding_value',['../classrag__diagnostic_1_1mechanism__cases_1_1_scenario.html#a3eec135cd9da136b27a520ef5792c57c',1,'rag_diagnostic::mechanism_cases::Scenario']]],
+  ['embeddings_5',['embeddings',['../classrag__pipeline_1_1index__telemetry_1_1_index_telemetry.html#a991dce4b465ac2d4da591a9632cdb35b',1,'rag_pipeline::index_telemetry::IndexTelemetry']]],
+  ['engine_6',['engine',['../classrag__diagnostic_1_1diagnose_1_1_diagnoser.html#a396a7a29ee00cd966d82dd591c006d2e',1,'rag_diagnostic.diagnose.Diagnoser.engine'],['../classrag__diagnostic_1_1ingestion_1_1_telemetry_ingestor.html#a05e3a26b109abcbee15d69fd7c384329',1,'rag_diagnostic.ingestion.TelemetryIngestor.engine']]],
+  ['engine_5ffactory_7',['engine_factory',['../classrag__diagnostic_1_1diagnostic__jobs_1_1_diagnostic_worker.html#ab3c8705e72cb8f4735f893fd88c0e03f',1,'rag_diagnostic::diagnostic_jobs::DiagnosticWorker']]],
+  ['enqueue_5fflagged_8',['enqueue_flagged',['../classrag__diagnostic_1_1diagnostic__jobs_1_1_diagnostic_worker.html#a5c833046d1f5697081afa6a79c7b0444',1,'rag_diagnostic::diagnostic_jobs::DiagnosticWorker']]],
+  ['envelope_9',['envelope',['../classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#a195389b5e95096699491a7f08fdf1f67',1,'rag_diagnostic::ui_api::UIReadModel']]],
+  ['evaluate_5ftrace_10',['evaluate_trace',['../classrag__diagnostic_1_1judge_1_1_judge.html#af592587f4af6681b310000c22575f53c',1,'rag_diagnostic.judge.Judge.evaluate_trace()'],['../classrag__diagnostic_1_1judge_1_1_unavailable_judge.html#aab8be94676fa5bc2f3456168c217e12d',1,'rag_diagnostic.judge.UnavailableJudge.evaluate_trace()'],['../classrag__diagnostic_1_1judge_1_1_l_l_m_judge.html#a5dad337898b953b1296a396cc630133b',1,'rag_diagnostic.judge.LLMJudge.evaluate_trace()']]],
+  ['events_11',['events',['../classrag__pipeline_1_1diagnostics_1_1_pipeline_trace.html#a24a2a0831cc4467c8fa6a1ef94eb46cc',1,'rag_pipeline::diagnostics::PipelineTrace']]],
+  ['evidence_5frequired_12',['EVIDENCE_REQUIRED',['../namespacerag__pipeline_1_1fault__injector.html#a2c4e56da69617ea65595fdb47473b26f',1,'rag_pipeline::fault_injector']]],
+  ['execute_13',['execute',['../classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a7a92d5b1e33830b7fdd60186289e57b5',1,'rag_pipeline::pipeline::RAGPipeline']]],
+  ['execution_14',['execution',['../classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#aa3f42a231c2d7d83f3b18976fd9ecd49',1,'rag_diagnostic::ui_api::UIReadModel']]],
+  ['execution_5fid_15',['EXECUTION_ID',['../namespacerag__diagnostic_1_1ui__api.html#a678e9641f2dc1f67f4ce280b1911099a',1,'rag_diagnostic::ui_api']]],
+  ['execution_5fids_16',['execution_ids',['../namespacerag__diagnostic_1_1telemetry.html#a4c9e6619ffd14e8984c8ffbcf5675f51',1,'rag_diagnostic::telemetry']]],
+  ['execution_5fpayload_17',['execution_payload',['../classrag__pipeline_1_1diagnostics_1_1_pipeline_trace.html#aa53c158bf4b3a4144b3f3657bfaab112',1,'rag_pipeline::diagnostics::PipelineTrace']]],
+  ['execution_5fspan_18',['EXECUTION_SPAN',['../namespacerag__otel__adapter.html#ab8a5cde496b570fb66299062d91e4d96',1,'rag_otel_adapter']]],
+  ['execution_5fspan_19',['execution_span',['../namespacerag__diagnostic_1_1otlp__normalizer.html#a0913f75524dfe225969eb415a3546f52',1,'rag_diagnostic.otlp_normalizer.execution_span()'],['../namespacerag__pipeline_1_1telemetry.html#a6650a5a531674b030ab2a3f8e852157c',1,'rag_pipeline.telemetry.execution_span(str query, str|None flag_reason=None)']]],
+  ['executionspan_20',['ExecutionSpan',['../classrag__pipeline_1_1telemetry_1_1_execution_span.html',1,'rag_pipeline::telemetry']]],
+  ['export_21',['export',['../classrag__pipeline_1_1telemetry_1_1_otlp_json_file_exporter.html#a6b5e804c23c242a8c2ba81766f0eb278',1,'rag_pipeline::telemetry::OtlpJsonFileExporter']]]
+];

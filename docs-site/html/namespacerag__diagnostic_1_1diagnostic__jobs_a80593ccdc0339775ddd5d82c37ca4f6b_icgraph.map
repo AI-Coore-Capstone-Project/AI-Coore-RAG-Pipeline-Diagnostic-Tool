@@ -1,0 +1,9 @@
+<map id="rag_diagnostic.diagnostic_jobs.now" name="rag_diagnostic.diagnostic_jobs.now">
+<area shape="rect" id="Node000001" title=" " alt="" coords="521,46,689,87"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1diagnostic__jobs_1_1_diagnostic_worker.html#a81f7dd5f46b88beabaf92be70184f61d" title=" " alt="" coords="266,13,472,54"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="503,53,472,50,472,45,508,52"/>
+<area shape="rect" id="Node000004" href="$classrag__diagnostic_1_1diagnostic__jobs_1_1_diagnostic_worker.html#af599f121291ebf6bde62b8d2844d432f" title=" " alt="" coords="265,78,473,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="508,80,474,87,473,82,503,80"/>
+<area shape="rect" id="Node000003" href="$classrag__diagnostic_1_1diagnostic__jobs_1_1_diagnostic_worker.html#a5c833046d1f5697081afa6a79c7b0444" title="Backfill already&#45;ingested flagged executions as well as new arrivals." alt="" coords="5,5,217,61"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="248,34,217,36,217,31,253,33"/>
+</map>

@@ -1,4 +1,27 @@
+/**
+ * Provides the server-side gateway to the Python diagnostic backend.
+ * Reads backend connection settings and the registry token from
+ * server environment variables.
+ *
+ * @module
+ */
+
+/**
+ * Validates and forwards supported requests to the diagnostic backend.
+ *
+ * Preserves query parameters and adds the registry token to the
+ * outgoing Authorization header. For application registration,
+ * parses and forwards the JSON request body.
+ *
+ * @param request - Incoming HTTP request.
+ * @param path - Route segments appended to the backend's `/api/v1/` path.
+ * @returns A promise containing the backend JSON response and status,
+ * or a gateway error response: 400 for invalid registration JSON,
+ * 404 for an unsupported route, 405 for an unsupported method,
+ * 503 for a missing token, or 502 if forwarding or response parsing fails.
+ */
 /** Server-only gateway. Registry credentials never enter browser bundles. */
+
 export async function proxyBackend(request: Request, path: string[]) {
   const baseUrl = process.env.RAG_API_BASE_URL ?? "http://127.0.0.1:4318";
   const token = process.env.RAG_REGISTRY_TOKEN;

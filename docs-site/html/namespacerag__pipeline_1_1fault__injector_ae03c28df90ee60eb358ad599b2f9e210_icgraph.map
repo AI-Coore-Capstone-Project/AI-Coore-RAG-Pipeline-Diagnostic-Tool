@@ -1,0 +1,17 @@
+<map id="rag_pipeline.fault_injector._text" name="rag_pipeline.fault_injector._text">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1021,96,1140,137"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1fault__injector.html#a81f580ba1a60caa23b83c01081b478a5" title="Return the new value and edits whose offsets refer to the original value." alt="" coords="815,5,935,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1022,88,972,67,930,49,931,44,974,62,1027,89"/>
+<area shape="rect" id="Node000003" href="$classrag__pipeline_1_1fault__injector_1_1_fault_injection_engine.html#abd3681be7e880f91c30a744a9cd74203" title=" " alt="" coords="534,55,729,111"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="1003,111,972,111,730,93,730,88,973,106,1008,111"/>
+<area shape="rect" id="Node000006" href="$classrag__pipeline_1_1fault__injector_1_1_fault_injection_engine.html#a132f1f372f782fc83fb182a1a823683c" title=" " alt="" coords="777,120,973,176"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="1008,128,973,136,973,130,1003,128"/>
+<area shape="rect" id="Node000007" href="$namespacerag__pipeline_1_1fault__injector.html#aa128027274ae82778ee83527b824dc38" title="Apply a planned fault at its pipeline boundary and return observed evidence." alt="" coords="782,200,968,241"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="1043,145,974,191,947,202,946,197,971,186,1038,147"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="797,44,730,63,729,57,802,43"/>
+<area shape="rect" id="Node000004" href="$classrag__pipeline_1_1fault__injector_1_1_fault_injection_engine.html#aff00fead79e61af51ca22609f8ff039a" title="Validate the manifest and return its registry and file mutation plan." alt="" coords="267,55,486,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="516,83,487,86,486,80,521,83"/>
+<area shape="rect" id="Node000005" href="$classrag__pipeline_1_1fault__injector_1_1_fault_injection_engine.html#af1b8f69afb8bb01a686dd633e95a6331" title=" " alt="" coords="5,55,219,111"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="249,84,220,86,218,80,254,82"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="759,118,729,112,730,107,765,118"/>
+</map>
