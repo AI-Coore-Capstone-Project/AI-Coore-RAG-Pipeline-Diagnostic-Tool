@@ -1,0 +1,16 @@
+<map id="rag_diagnostic.server.Handler._registry" name="rag_diagnostic.server.Handler._registry">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,63,202,103"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1server_1_1_handler.html#ad36f22f4856dbb2c47f1b782fda50263" title=" " alt="" coords="496,17,723,43"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,60,189,35,249,15,318,5,388,3,455,6,518,14,512,15,455,11,388,8,318,11,250,20,191,40,141,65"/>
+<area shape="rect" id="Node000004" href="$namespacerag__diagnostic_1_1server.html#a55730d6f26e4aac003f865cca3f5fe0e" title=" " alt="" coords="274,29,422,70"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="201,67,261,61,256,63,203,72"/>
+<area shape="rect" id="Node000005" href="$classrag__diagnostic_1_1server_1_1_handler.html#a59b98c8bd09a32322db16f83e7e02887" title=" " alt="" coords="250,95,446,135"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="202,93,237,100,231,101,202,99"/>
+<area shape="rect" id="Node000007" href="$classrag__diagnostic_1_1server_1_1_handler.html#afb34858d18e0d4a49d1207d59b1c9fbe" title=" " alt="" coords="250,160,446,201"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="150,101,251,145,272,155,266,154,249,150,149,107"/>
+<area shape="rect" id="Node000003" href="$classrag__diagnostic_1_1server_1_1_handler.html#a9ce39a2b94588b7dbe14a931ecae6a7a" title=" " alt="" coords="773,17,1005,43"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="724,27,760,29,755,30,724,32"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="412,92,550,49,556,47,413,97"/>
+<area shape="rect" id="Node000006" href="$classrag__diagnostic_1_1server_1_1_handler.html#a91abc07fbfa63cdf2f98c0ce1a9ee8a7" title=" " alt="" coords="494,102,725,128"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="446,112,481,115,476,115,447,118"/>
+</map>

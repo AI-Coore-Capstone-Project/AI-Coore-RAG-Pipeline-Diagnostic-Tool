@@ -1,0 +1,5 @@
+<map id="rag_pipeline.telemetry.stage_span" name="rag_pipeline.telemetry.stage_span">
+<area shape="rect" id="Node000001" title="A child span for one logical stage, tagged with rag.stage." alt="" coords="5,13,223,38"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1telemetry.html#aca342ebd72a9349073aeb6f381543a9b" title=" " alt="" coords="271,5,421,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,23,258,26,253,26,223,28"/>
+</map>

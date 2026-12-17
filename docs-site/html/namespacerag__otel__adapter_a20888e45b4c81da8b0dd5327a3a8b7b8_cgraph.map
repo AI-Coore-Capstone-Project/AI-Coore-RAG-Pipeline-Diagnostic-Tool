@@ -1,0 +1,8 @@
+<map id="rag_otel_adapter._shape_problem" name="rag_otel_adapter._shape_problem">
+<area shape="rect" id="Node000001" title="Checks the evidence shapes in the producer contract." alt="" coords="5,5,168,46"/>
+<area shape="rect" id="Node000002" href="$namespacerag__otel__adapter.html#a8136b1ff3ac8874335f7ce874e3a3358" title=" " alt="" coords="401,5,538,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,20,216,19,353,19,388,22,383,23,353,24,216,24,169,25"/>
+<area shape="rect" id="Node000003" href="$namespacerag__otel__adapter.html#a4ca7c5d0857cb9aae7712f00a6dfaf24" title=" " alt="" coords="216,33,353,74"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,34,203,42,198,42,168,40"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="353,41,383,39,388,38,353,46"/>
+</map>

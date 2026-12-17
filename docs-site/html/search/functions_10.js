@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['raw_5fspans_0',['raw_spans',['../classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#a4b1056a5dc071b8957e5da421ba7f3e1',1,'rag_diagnostic::ui_api::UIReadModel']]],
+  ['reconstruct_1',['reconstruct',['../namespacerag__diagnostic_1_1stage__diagnosis.html#a2145c617f8516a77aee132833d47797b',1,'rag_diagnostic::stage_diagnosis']]],
+  ['record_2',['record',['../classrag__pipeline_1_1diagnostics_1_1_pipeline_trace.html#a31bfd8179f71b8fa05f27a01bfb46e48',1,'rag_pipeline::diagnostics::PipelineTrace']]],
+  ['record_5ferror_3',['record_error',['../classrag__diagnostic_1_1diagnostic__engine_1_1_diagnostic_engine.html#a37f28662534352d1225ee46573bfd025',1,'rag_diagnostic::diagnostic_engine::DiagnosticEngine']]],
+  ['records_4',['records',['../classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#aa379ab070344a5abbf3a580eb2645b24',1,'rag_diagnostic::ui_api::UIReadModel']]],
+  ['register_5',['register',['../classrag__diagnostic_1_1otlp__store_1_1_store.html#a928168a9ba8ed383d6ea9f1d8bd753fc',1,'rag_diagnostic::otlp_store::Store']]],
+  ['registry_5ftokens_6',['registry_tokens',['../namespacerag__diagnostic_1_1server.html#a57e373af93a003bcbb1a56762162e5dd',1,'rag_diagnostic::server']]],
+  ['removed_5fsource_5fpassages_7',['removed_source_passages',['../namespacerag__diagnostic_1_1boundary__comparisons.html#a39c3c6fa2d435ca874bc1433ab8af877',1,'rag_diagnostic::boundary_comparisons']]],
+  ['render_8',['render',['../classrag__diagnostic_1_1stage__diagnosis_1_1_stage_verdict.html#abfbf11871bb7f002eb6b91933c2f7d5e',1,'rag_diagnostic::stage_diagnosis::StageVerdict']]],
+  ['request_9',['request',['../classrag__diagnostic_1_1diagnostic__jobs_1_1_diagnostic_worker.html#a81f7dd5f46b88beabaf92be70184f61d',1,'rag_diagnostic::diagnostic_jobs::DiagnosticWorker']]],
+  ['rerank_5fpositions_10',['rerank_positions',['../namespacerag__diagnostic_1_1trace.html#a0736a93ddbfea4181f8433f2b0c3208f',1,'rag_diagnostic::trace']]],
+  ['reranking_5fcomparison_11',['reranking_comparison',['../namespacerag__diagnostic_1_1boundary__comparisons.html#a68c8bb5e26bfcc72ccb2efe188e44ea4',1,'rag_diagnostic::boundary_comparisons']]],
+  ['retrieve_12',['retrieve',['../classrag__diagnostic_1_1adapter_1_1_pipeline_adapter.html#a9524a891291633543578f39b23087e20',1,'rag_diagnostic.adapter.PipelineAdapter.retrieve()'],['../classrag__diagnostic_1_1adapters_1_1open__ragbench_1_1_open_r_a_g_bench_adapter.html#a9361abc701bdde0f11f7c653b4a84877',1,'rag_diagnostic.adapters.open_ragbench.OpenRAGBenchAdapter.retrieve()'],['../classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#ac4108703c3d1ee00d83eec207330bdbb',1,'rag_pipeline.pipeline.RAGPipeline.retrieve()']]],
+  ['retryable_13',['retryable',['../classgemini__client_1_1_gemini_a_p_i_error.html#a395439dd8a84c1a6e174314f33a68835',1,'gemini_client::GeminiAPIError']]],
+  ['rotate_14',['rotate',['../classrag__diagnostic_1_1otlp__store_1_1_store.html#a23cbb618de9d368c4a7b7374669d4e19',1,'rag_diagnostic::otlp_store::Store']]],
+  ['run_15',['run',['../classrag__diagnostic_1_1adapter_1_1_pipeline_adapter.html#a5e6bb1feef037f9a408b39dcb9c7e34f',1,'rag_diagnostic.adapter.PipelineAdapter.run()'],['../classrag__diagnostic_1_1adapters_1_1open__ragbench_1_1_open_r_a_g_bench_adapter.html#a51e2abfff3059a94fec4f7d8cac69bcd',1,'rag_diagnostic.adapters.open_ragbench.OpenRAGBenchAdapter.run()']]],
+  ['run_5fexperiment_16',['run_experiment',['../namespacerag__pipeline_1_1chunk__fragmentation__demo.html#ab4d1042f6bb5cd0ef10b0fc8eca4c7dc',1,'rag_pipeline::chunk_fragmentation_demo']]],
+  ['run_5finjection_5fsuite_17',['run_injection_suite',['../classrag__pipeline_1_1fault__injector_1_1_fault_injection_engine.html#af1b8f69afb8bb01a686dd633e95a6331',1,'rag_pipeline::fault_injector::FaultInjectionEngine']]],
+  ['run_5fmechanism_5fsuite_18',['run_mechanism_suite',['../namespacerag__diagnostic_1_1mechanism__benchmark.html#acedb30a3d39d0a8b0c0f28127f4871ce',1,'rag_diagnostic::mechanism_benchmark']]],
+  ['run_5fone_19',['run_one',['../classrag__diagnostic_1_1accuracy__runs_1_1_accuracy_runs.html#a900a716bb8b91d39dd9a192814feddc8',1,'rag_diagnostic.accuracy_runs.AccuracyRuns.run_one()'],['../classrag__diagnostic_1_1diagnostic__jobs_1_1_diagnostic_worker.html#af599f121291ebf6bde62b8d2844d432f',1,'rag_diagnostic.diagnostic_jobs.DiagnosticWorker.run_one()']]],
+  ['run_5fwith_5ftrace_20',['run_with_trace',['../classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a3296d4234a1489e35116183a6bb26c06',1,'rag_pipeline::pipeline::RAGPipeline']]]
+];

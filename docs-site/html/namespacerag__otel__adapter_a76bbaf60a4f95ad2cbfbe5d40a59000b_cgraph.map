@@ -1,0 +1,14 @@
+<map id="rag_otel_adapter._stages" name="rag_otel_adapter._stages">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,46,172,72"/>
+<area shape="rect" id="Node000002" href="$namespacerag__otel__adapter.html#aa704819d01d0210c9b7a694669730a80" title=" " alt="" coords="220,5,403,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,44,206,41,201,43,173,49"/>
+<area shape="rect" id="Node000003" href="$namespacerag__otel__adapter.html#a08e4e48285bb14ccb3568a9a3ad9459d" title=" " alt="" coords="232,71,391,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="172,68,219,77,213,78,172,74"/>
+<area shape="rect" id="Node000004" href="$namespacerag__otel__adapter.html#a20888e45b4c81da8b0dd5327a3a8b7b8" title="Checks the evidence shapes in the producer contract." alt="" coords="451,71,613,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="391,88,438,91,433,91,392,94"/>
+<area shape="rect" id="Node000005" href="$namespacerag__otel__adapter.html#a8136b1ff3ac8874335f7ce874e3a3358" title=" " alt="" coords="847,71,984,111"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="614,85,661,84,799,84,834,88,828,88,799,90,661,90,614,91"/>
+<area shape="rect" id="Node000006" href="$namespacerag__otel__adapter.html#a4ca7c5d0857cb9aae7712f00a6dfaf24" title=" " alt="" coords="661,99,799,139"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="614,100,649,107,643,107,613,105"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="799,106,828,104,834,103,799,111"/>
+</map>

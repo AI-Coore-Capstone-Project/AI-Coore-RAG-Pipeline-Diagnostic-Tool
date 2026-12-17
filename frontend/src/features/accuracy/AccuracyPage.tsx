@@ -1,5 +1,10 @@
 "use client";
-
+/**
+ * Displays controlled diagnostic benchmark runs, accuracy metrics,
+ * comparisons, charts, and individual test results.
+ *
+ * @module
+ */
 import Link from "next/link";
 import { useState } from "react";
 import ApiStatus from "@/components/ApiStatus";
@@ -12,13 +17,22 @@ import {
 
 const panel = "min-w-0 rounded-2xl border border-slate-800 bg-slate-900/70 p-5";
 const select = "mt-2 w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm";
+/** Summary metrics displayed on the accuracy cards, with scoring descriptions. */
 const measures = [
   { key: "suite_accuracy", label: "Overall accuracy", note: "Exact root, fault set and expected statuses" },
   { key: "primary_accuracy", label: "Primary accuracy", note: "Exact primary mechanism and stage on fault cases" },
   { key: "stage_accuracy", label: "Stage accuracy", note: "Correct primary stage on fault cases" },
   { key: "mechanism_precision", label: "Mechanism precision", note: "Correct fault labels among all predictions" },
 ] as const;
-
+/**
+ * Calculates the difference between two metric values in percentage points.
+ *
+ * @param summary - Current run summary.
+ * @param baseline - Optional comparison run summary.
+ * @param metric - Summary field to compare.
+ * @returns The signed difference formatted to one decimal place,
+ * or null when either value is not numeric.
+ */
 function comparisonDelta(summary: Summary, baseline: Summary | undefined, metric: keyof Summary) {
   const current = summary[metric];
   const previous = baseline?.[metric];
@@ -26,7 +40,14 @@ function comparisonDelta(summary: Summary, baseline: Summary | undefined, metric
   const points = (current - previous) * 100;
   return `${points >= 0 ? "+" : ""}${points.toFixed(1)} pp vs comparison`;
 }
-
+/**
+ * Displays a benchmark run's error, progress, or incomplete-case warning.
+ *
+ * @param props - Status component properties.
+ * @param props.run - Benchmark run to inspect.
+ * @returns An error message, progress panel, warning, or null
+ * when no status message is needed.
+ */
 function RunStatus({ run }: { run: AccuracyRun }) {
   if (run.error_message) return <ApiStatus error={run.error_message} />;
   if (isActive(run)) {
@@ -48,7 +69,16 @@ function RunStatus({ run }: { run: AccuracyRun }) {
   }
   return null;
 }
-
+/**
+ * Displays diagnostic accuracy results from the controlled fault suite.
+ *
+ * Loads run history and selected reports, polls history while runs
+ * are active, and allows authorized users to request a new run.
+ * Supports comparisons and filtering by mechanism and outcome.
+ *
+ * @returns The accuracy page with run controls, metrics, charts,
+ * individual case results, and loading or error messages.
+ */
 export default function AccuracyPage() {
   const history = useApi<AccuracyHistory>("accuracy-runs", { pollIntervalMs: 2000, pollWhile: pollHistory });
   const [selectedId, setSelectedId] = useState("");
@@ -71,14 +101,28 @@ export default function AccuracyPage() {
     (!outcome || row.outcome === outcome) &&
     (!mechanism || row.expected_faults.includes(mechanism) || row.predicted_faults.includes(mechanism)),
   );
-
+  /**
+   * Selects a benchmark run and clears the case filters.
+   * Clears the comparison if it matches the selected run.
+   *
+   * @param id - Identifier of the run to select.
+   * @returns Nothing; updates the page state.
+   */
   function selectRun(id: string) {
     setSelectedId(id);
     if (comparisonId === id) setComparisonId("");
     setOutcome("");
     setMechanism("");
   }
-
+  /**
+   * Requests a new controlled benchmark run from the backend.
+   *
+   * Selects the returned run and refreshes history on success.
+   * Stores request errors for display and clears the starting
+   * indicator when the request finishes.
+   *
+   * @returns A promise that resolves when request handling finishes.
+   */
   async function start() {
     setStarting(true);
     setStartError("");

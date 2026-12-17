@@ -1,4 +1,12 @@
 "use client";
+/**
+ * Diagnostic control center page.
+ *
+ * Displays execution counts, application activity, abstention rates,
+ * and stage latency for the selected time range and filters.
+ *
+ * @module
+ */
 
 import { Cable, RefreshCw } from "lucide-react";
 import Link from "next/link";
@@ -10,13 +18,18 @@ import {
 } from "@/features/console/ui";
 import { useApi } from "@/hooks/use-api";
 import type { App, Counts, Dashboard, Page } from "@/lib/api";
-
+/** Available application activity metrics and their display colors. */
 const metrics = [
   { key: "observed_traces", label: "Executions", tone: "cyan" },
   { key: "flagged_traces", label: "Flagged", tone: "amber" },
   { key: "runtime_failed_traces", label: "Runtime failures", tone: "rose" },
 ] as const;
-
+/**
+ * Creates a recent UTC time range ending at the next minute boundary.
+ *
+ * @param hours - Number of hours included in the range.
+ * @returns Start and end timestamps formatted for the date-time inputs.
+ */
 function recentWindow(hours: number) {
   const now = Date.now();
   const end = Math.ceil(now / 60_000) * 60_000;
@@ -25,7 +38,14 @@ function recentWindow(hours: number) {
     to: new Date(end).toISOString().slice(0, 16),
   };
 }
-
+/**
+ * Displays the diagnostic control center and its filters.
+ *
+ * Loads dashboard data and applications, supports manual refresh,
+ * and links summary metrics to filtered execution traces.
+ *
+ * @returns The control center page.
+ */
 export default function Home() {
   const [time, setTime] = useState<{ from: string; to: string }>();
   const [preset, setPreset] = useState(24);

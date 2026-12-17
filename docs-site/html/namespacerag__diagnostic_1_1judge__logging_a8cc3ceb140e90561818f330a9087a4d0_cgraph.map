@@ -1,0 +1,8 @@
+<map id="rag_diagnostic.judge_logging.log_saved_judge_exchange" name="rag_diagnostic.judge_logging.log_saved_judge_exchange">
+<area shape="rect" id="Node000001" title="Show recorded I/O when resume skips an already diagnosed execution." alt="" coords="5,5,176,61"/>
+<area shape="rect" id="Node000002" href="$namespacerag__diagnostic_1_1judge__logging.html#a6eb065b26f4d464a06a99425352b04ac" title=" " alt="" coords="421,13,588,54"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,25,224,23,373,23,408,26,403,27,373,28,224,28,177,30"/>
+<area shape="rect" id="Node000003" href="$namespacerag__diagnostic_1_1judge__logging.html#a82956d4eea573819f7987de58a89fc23" title=" " alt="" coords="224,37,373,93"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="176,44,211,51,206,52,176,49"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="373,51,403,49,408,48,374,56"/>
+</map>

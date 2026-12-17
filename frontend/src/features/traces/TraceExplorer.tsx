@@ -1,5 +1,10 @@
 "use client";
-
+/**
+ * Provides the trace explorer with filters, execution timing charts,
+ * paginated results, and links to trace and span details.
+ *
+ * @module
+ */
 import { ArrowUpRight, RefreshCw, Search } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
@@ -12,17 +17,29 @@ import {
 } from "@/features/console/ui";
 import { useApi } from "@/hooks/use-api";
 import type { App, Execution, Page } from "@/lib/api";
-
+/** Default filter values; empty strings leave filters unset. */
 const blankFilters = {
   app_id: "", environment: "", status: "", flagged: "", diagnosis_state: "", from: "", to: "",
 };
+/** Filter fields supported by the trace explorer. */
 type Filters = typeof blankFilters;
 const filterKeys = Object.keys(blankFilters) as (keyof Filters)[];
 const diagnosisStates = ["not_requested", "queued", "running", "completed", "failed", "insufficient_evidence"];
 const shortTime = new Intl.DateTimeFormat(undefined, {
   month: "short", day: "numeric", hour: "numeric", minute: "2-digit",
 });
-
+/**
+ * Plots execution start times against durations.
+ *
+ * Excludes executions with missing durations or invalid start times.
+ * Colors points by runtime status and flag, and marks the selected point.
+ *
+ * @param props - Chart properties.
+ * @param props.traces - Executions from the current filtered page.
+ * @param props.onSelect - Callback receiving the clicked execution's ID.
+ * @param props.active - Optional ID of the selected execution.
+ * @returns The timing chart, or an empty-state message when no points exist.
+ */
 function TracePlot({ traces, onSelect, active }: {
   traces: Execution[]; onSelect: (id: string) => void; active?: string;
 }) {
@@ -60,7 +77,18 @@ function TracePlot({ traces, onSelect, active }: {
     </div>
   );
 }
-
+/**
+ * Displays pipeline executions with filtering, search, and pagination.
+ *
+ * Sends supported filters and pagination cursors to the backend.
+ * Applies text search and sorting to the current page only.
+ * Provides chart selection and links to trace and span details.
+ *
+ * @param props - Trace explorer properties.
+ * @param props.initialFilters - Initial values for supported filter fields.
+ * @returns The trace explorer page with loading and error messages,
+ * execution timing, filters, and the results table.
+ */
 export default function TraceExplorer({ initialFilters }: { initialFilters: Record<string, string> }) {
   const [search, setSearch] = useState("");
   const [filters, setFilters] = useState<Filters>(() => Object.fromEntries(
@@ -93,12 +121,22 @@ export default function TraceExplorer({ initialFilters }: { initialFilters: Reco
     { label: "Runtime failures", value: "failed", count: traces.filter((item) => item.status === "failed").length, key: "status" },
     { label: "Flagged", value: "true", count: traces.filter((item) => item.flagged).length, key: "flagged" },
   ] as const;
-
+  /**
+   * Updates one filter and returns pagination to the first page.
+   *
+   * @param key - Filter field to update.
+   * @param value - New filter value.
+   * @returns Nothing.
+   */
   function filter(key: keyof Filters, value: string) {
     setFilters((current) => ({ ...current, [key]: value }));
     setPages([""]);
   }
-
+  /**
+   * Clears filters and text search, then returns to the first page.
+   *
+   * @returns Nothing.
+   */
   function reset() {
     setFilters(blankFilters);
     setSearch("");

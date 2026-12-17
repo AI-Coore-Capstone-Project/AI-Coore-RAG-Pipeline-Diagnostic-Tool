@@ -1,0 +1,12 @@
+<map id="rag_otel_adapter._stage_record" name="rag_otel_adapter._stage_record">
+<area shape="rect" id="Node000001" title=" " alt="" coords="851,29,1010,70"/>
+<area shape="rect" id="Node000002" href="$namespacerag__otel__adapter.html#a76bbaf60a4f95ad2cbfbe5d40a59000b" title=" " alt="" coords="636,37,803,62"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="833,50,803,52,803,47,838,50"/>
+<area shape="rect" id="Node000003" href="$namespacerag__otel__adapter.html#ab707b0d9a76848f3006d4a610525ffd4" title=" " alt="" coords="405,29,588,70"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="619,50,589,52,589,47,624,50"/>
+<area shape="rect" id="Node000004" href="$namespacerag__otel__adapter.html#a45e7dd139327f0e117fa630b6622eb27" title="Map OTLP/JSON export requests to one execution record per rag.query span." alt="" coords="181,37,357,62"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="387,50,357,52,357,47,392,50"/>
+<area shape="rect" id="Node000005" href="$namespacerag__otel__adapter_1_1____main____.html#a7ef7e0ba4dbb24a9678021d2cf41cfc6" title=" " alt="" coords="5,29,133,70"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="162,50,133,52,133,47,168,49"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="100,14,89,10,69,8,50,10,39,15,34,20,36,29,31,28,29,19,35,10,49,5,69,3,91,5,105,13"/>
+</map>

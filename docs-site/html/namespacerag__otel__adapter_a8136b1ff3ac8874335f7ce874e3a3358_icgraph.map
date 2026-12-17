@@ -1,0 +1,19 @@
+<map id="rag_otel_adapter._is_number" name="rag_otel_adapter._is_number">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1454,35,1591,75"/>
+<area shape="rect" id="Node000002" href="$namespacerag__otel__adapter.html#a4ca7c5d0857cb9aae7712f00a6dfaf24" title=" " alt="" coords="1268,5,1406,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1436,42,1406,39,1406,34,1441,42"/>
+<area shape="rect" id="Node000003" href="$namespacerag__otel__adapter.html#a20888e45b4c81da8b0dd5327a3a8b7b8" title="Checks the evidence shapes in the producer contract." alt="" coords="1058,35,1220,75"/>
+<area shape="poly" id="edge9_Node000001_Node000003" title=" " alt="" coords="1441,57,1406,60,1268,60,1221,60,1221,54,1268,55,1406,55,1435,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1256,38,1221,46,1221,40,1250,38"/>
+<area shape="rect" id="Node000004" href="$namespacerag__otel__adapter.html#a08e4e48285bb14ccb3568a9a3ad9459d" title=" " alt="" coords="851,35,1010,75"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1040,55,1010,58,1010,52,1045,55"/>
+<area shape="rect" id="Node000005" href="$namespacerag__otel__adapter.html#a76bbaf60a4f95ad2cbfbe5d40a59000b" title=" " alt="" coords="636,42,803,68"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="833,55,803,58,803,52,838,55"/>
+<area shape="rect" id="Node000006" href="$namespacerag__otel__adapter.html#ab707b0d9a76848f3006d4a610525ffd4" title=" " alt="" coords="405,35,588,75"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="619,55,589,58,589,52,624,55"/>
+<area shape="rect" id="Node000007" href="$namespacerag__otel__adapter.html#a45e7dd139327f0e117fa630b6622eb27" title="Map OTLP/JSON export requests to one execution record per rag.query span." alt="" coords="181,42,357,68"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="387,55,357,58,357,52,392,55"/>
+<area shape="rect" id="Node000008" href="$namespacerag__otel__adapter_1_1____main____.html#a7ef7e0ba4dbb24a9678021d2cf41cfc6" title=" " alt="" coords="5,35,133,75"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="162,55,133,58,133,52,168,55"/>
+<area shape="poly" id="edge8_Node000008_Node000008" title=" " alt="" coords="100,19,89,16,69,13,50,15,39,20,34,26,36,34,31,34,29,25,35,16,49,10,69,8,91,10,105,19"/>
+</map>

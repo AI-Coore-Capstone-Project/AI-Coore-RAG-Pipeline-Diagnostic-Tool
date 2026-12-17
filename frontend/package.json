@@ -25,6 +25,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
+    "typedoc": "^0.28.20",
     "typescript": "^5"
   }
 }

@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,13,55,38"/>
+<area shape="rect" id="Node000001" href="$classrag__diagnostic_1_1adapter_1_1_pipeline_adapter.html" title=" " alt="" coords="103,5,304,46"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="70,23,105,25,100,26,70,28"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1adapters_1_1open__ragbench_1_1_open_r_a_g_bench_adapter.html" title=" " alt="" coords="352,5,579,46"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="319,23,354,26,349,26,319,28"/>
+</map>

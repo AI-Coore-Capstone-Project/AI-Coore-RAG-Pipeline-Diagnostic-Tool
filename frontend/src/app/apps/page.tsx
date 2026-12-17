@@ -1,5 +1,12 @@
 "use client";
-
+/**
+ * Application registry page.
+ *
+ * Lists registered services, summarizes received telemetry and environments,
+ * and provides search, filtering, sorting, and pagination.
+ *
+ * @module
+ */
 import { ArrowUpRight, Cable, Layers, RefreshCw, Search } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
@@ -9,7 +16,14 @@ import {
 } from "@/features/console/ui";
 import { useApi } from "@/hooks/use-api";
 import { type App, type Page, api } from "@/lib/api";
-
+/**
+ * Displays registered applications and their telemetry status.
+ *
+ * Applies search, status, environment, and sorting options to loaded
+ * applications. Additional applications can be loaded using pagination.
+ *
+ * @returns The application registry page.
+ */
 export default function ApplicationsPage() {
   const registry = useApi<Page<App>>("apps?limit=50");
   const [extra, setExtra] = useState<Page<App>>();
@@ -38,8 +52,16 @@ export default function ApplicationsPage() {
     }
     return a.service_name.localeCompare(b.service_name);
   });
-
+  /**
+   * Loads the next page of registered applications.
+   *
+   * Appends results to the loaded list and displays any request error.
+   * Skips the request when no cursor exists or a request is already running.
+   *
+   * @returns A promise that resolves after loading finishes.
+   */
   async function loadMore() {
+
     if (!cursor || loadingMore) return;
     setLoadingMore(true);
     setMoreError("");
@@ -52,7 +74,11 @@ export default function ApplicationsPage() {
       setLoadingMore(false);
     }
   }
-
+/**
+ * Clears additional pages and pagination errors, then reloads the registry.
+ *
+ * @returns Nothing.
+ */
   function refresh() {
     setExtra(undefined);
     setMoreError("");

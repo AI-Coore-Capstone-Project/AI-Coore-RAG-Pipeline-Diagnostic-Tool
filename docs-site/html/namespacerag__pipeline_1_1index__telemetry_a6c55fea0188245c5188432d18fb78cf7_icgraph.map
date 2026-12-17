@@ -1,0 +1,9 @@
+<map id="rag_pipeline.index_telemetry.locator" name="rag_pipeline.index_telemetry.locator">
+<area shape="rect" id="Node000001" title=" " alt="" coords="506,49,631,90"/>
+<area shape="rect" id="Node000002" href="$classrag__pipeline_1_1index__telemetry_1_1_index_telemetry.html#a1612f4cbc944404022801a7a4ac4d862" title=" " alt="" coords="282,5,458,61"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="488,55,458,52,458,46,494,55"/>
+<area shape="rect" id="Node000004" href="$namespacerag__pipeline_1_1index__telemetry.html#a381f681652efcaeae492847adf7e33b5" title="Return a verified manifest reference; never rerun parsing/chunking on a query." alt="" coords="282,85,458,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="494,83,459,92,458,87,488,84"/>
+<area shape="rect" id="Node000003" href="$classrag__pipeline_1_1index__telemetry_1_1_index_telemetry.html#af47f02e1b1d3754ee3f1d78ffb05d91e" title=" " alt="" coords="5,13,234,54"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="264,34,235,36,234,31,269,33"/>
+</map>

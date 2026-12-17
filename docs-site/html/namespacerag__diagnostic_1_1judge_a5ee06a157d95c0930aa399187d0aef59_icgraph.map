@@ -1,0 +1,7 @@
+<map id="rag_diagnostic.judge.citation_spans" name="rag_diagnostic.judge.citation_spans">
+<area shape="rect" id="Node000001" title="Split long context into contiguous, verbatim spans whose IDs are array indices." alt="" coords="534,5,720,46"/>
+<area shape="rect" id="Node000002" href="$namespacerag__diagnostic_1_1judge.html#a32db99817a1c1363c29c28945eff1674" title="Serialize exactly the artifact view delivered to the model." alt="" coords="311,5,486,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="516,26,487,28,486,23,521,26"/>
+<area shape="rect" id="Node000003" href="$classrag__diagnostic_1_1judge_1_1_l_l_m_judge.html#a5dad337898b953b1296a396cc630133b" title=" " alt="" coords="5,5,263,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="292,26,263,28,263,23,298,26"/>
+</map>

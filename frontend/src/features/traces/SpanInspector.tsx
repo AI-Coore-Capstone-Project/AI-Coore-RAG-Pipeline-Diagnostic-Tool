@@ -1,5 +1,10 @@
 "use client";
-
+/**
+ * Displays captured execution spans, their timing relationships,
+ * runtime status, and recorded inputs and outputs.
+ *
+ * @module
+ */
 import { ArrowUpRight, RefreshCw, Search, ZoomIn, ZoomOut } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
@@ -9,8 +14,12 @@ import {
 } from "@/features/console/ui";
 import { useApi } from "@/hooks/use-api";
 import type { App, Execution, Page } from "@/lib/api";
-
+/** Span attribute containing a key and a supported string or integer value. */
 type Attribute = { key: string; value: { stringValue?: string; intValue?: string | number } };
+/**
+ * Recorded telemetry span with identifiers, nanosecond timestamps,
+ * optional attributes, and an optional status code.
+ */
 type Span = {
   traceId: string;
   spanId: string;
@@ -21,34 +30,80 @@ type Span = {
   attributes?: Attribute[];
   status?: { code?: number };
 };
+/** Telemetry export structure containing spans grouped by resource and scope. */
 type ExportRequest = { resourceSpans?: { scopeSpans?: { spans?: Span[] }[] }[] };
+/**
+ * Span prepared for display with hierarchy depth, start offset,
+ * and duration. Offset and duration are measured in milliseconds.
+ */
 type TimedSpan = { span: Span; depth: number; offset: number; elapsed: number };
-
+/**
+ * Reads a supported span attribute as text.
+ *
+ * @param span - Span containing the attributes.
+ * @param key - Attribute key to find.
+ * @returns The string or integer value as text, or an empty string if absent.
+ */
 function attribute(span: Span, key: string) {
   const value = span.attributes?.find((item) => item.key === key)?.value;
   return value?.stringValue ?? String(value?.intValue ?? "");
 }
-
+/**
+ * Determines runtime status from recorded span and RAG attributes.
+ * A recorded failure takes priority over other status values.
+ *
+ * @param span - Span to inspect.
+ * @returns The recorded stage or execution status, or "ok" or "unknown".
+ */
 function recordedStatus(span: Span) {
   const stage = attribute(span, "rag.stage.status");
   const execution = attribute(span, "rag.execution.status");
   if (span.status?.code === 2 || stage === "failed" || execution === "failed") return "failed";
   return stage || execution || (span.status?.code === 1 ? "ok" : "unknown");
 }
-
+/**
+ * Calculates elapsed milliseconds between nanosecond timestamps.
+ *
+ * @param start - Starting Unix timestamp in nanoseconds.
+ * @param end - Ending Unix timestamp in nanoseconds.
+ * @returns The signed difference in milliseconds.
+ * @throws If either timestamp cannot be converted to a BigInt.
+ */
 function milliseconds(start: string, end: string) {
   return Number(BigInt(end) - BigInt(start)) / 1_000_000;
 }
-
+/**
+ * Converts a Unix nanosecond timestamp into a UTC ISO date string.
+ *
+ * @param value - Unix timestamp in nanoseconds.
+ * @returns The UTC timestamp, with precision reduced to milliseconds.
+ * @throws If the value cannot be converted or is outside the valid date range.
+ */
 function timestamp(value: string) {
   return new Date(Number(BigInt(value) / BigInt(1_000_000))).toISOString();
 }
-
+/**
+ * Formats valid JSON with indentation for display.
+ *
+ * @param value - Text that may contain JSON.
+ * @returns Formatted JSON, or the original text if parsing fails.
+ */
 function pretty(value: string) {
   try { return JSON.stringify(JSON.parse(value), null, 2); }
   catch { return value; }
 }
-
+/**
+ * Converts exported spans into hierarchy-ordered timing rows.
+ *
+ * Deduplicates spans by trace and span ID, validates timestamps,
+ * and calculates offsets from the earliest recorded start.
+ * Includes disconnected spans and avoids revisiting spans.
+ *
+ * @param request - Exported telemetry containing one trace.
+ * @returns Timing rows, or an empty array when no spans exist.
+ * @throws If identifiers or names are missing, timestamps are invalid,
+ * a span ends before it starts, or multiple traces are present.
+ */
 function timedSpans(request: ExportRequest) {
   const unique = new Map<string, Span>();
   for (const resource of request.resourceSpans ?? []) {
@@ -78,7 +133,12 @@ function timedSpans(request: ExportRequest) {
   const rows: TimedSpan[] = [];
   const visited = new Set<string>();
   const start = spans[0].startTimeUnixNano;
-
+  /**
+   * Adds a span and its unvisited descendants to the timing rows.
+   *
+   * @param root - Span from which traversal starts.
+   * @returns Nothing; updates the shared rows and visited identifiers.
+   */
   function visit(root: Span) {
     const stack = [{ span: root, depth: 0 }];
     while (stack.length) {
@@ -99,7 +159,15 @@ function timedSpans(request: ExportRequest) {
   spans.forEach(visit);
   return rows;
 }
-
+/**
+ * Displays one span's timing, identifiers, status, and captured payloads.
+ *
+ * @param props - Detail panel properties.
+ * @param props.row - Selected span and its calculated timing.
+ * @param props.onSelectParent - Callback for selecting the parent span.
+ * @param props.parentAvailable - Whether the parent can be selected.
+ * @returns The span detail panel with input and output tabs.
+ */
 function SpanDetail({ row, onSelectParent, parentAvailable }: {
   row: TimedSpan; onSelectParent: () => void; parentAvailable: boolean;
 }) {
@@ -141,7 +209,16 @@ function SpanDetail({ row, onSelectParent, parentAvailable }: {
     </Section>
   );
 }
-
+/**
+ * Displays span timing bars alongside the selected span's details.
+ *
+ * Supports search, failure filtering, sorting, and zooming.
+ * Requires at least one timing row.
+ *
+ * @param props - Waterfall properties.
+ * @param props.rows - Nonempty array of prepared span timing rows.
+ * @returns Timing metrics, the selectable waterfall, and span details.
+ */
 function Waterfall({ rows }: { rows: TimedSpan[] }) {
   const [selectedId, setSelectedId] = useState("");
   const [search, setSearch] = useState("");
@@ -256,7 +333,17 @@ function Waterfall({ rows }: { rows: TimedSpan[] }) {
     </>
   );
 }
-
+/**
+ * Loads recorded spans for a selected pipeline execution.
+ *
+ * Lists up to 100 executions and defaults to the newest returned
+ * execution when no initial identifier is supplied. Displays
+ * loading, request error, invalid data, and empty states.
+ *
+ * @param props - Inspector properties.
+ * @param props.initialExecutionId - Optional execution to select initially.
+ * @returns The span inspector page.
+ */
 export default function SpanInspector({ initialExecutionId = "" }: { initialExecutionId?: string }) {
   const [executionId, setExecutionId] = useState(initialExecutionId);
   const executions = useApi<Page<Execution>>("traces?limit=100");

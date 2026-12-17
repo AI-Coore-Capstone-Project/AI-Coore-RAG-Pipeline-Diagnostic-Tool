@@ -1,0 +1,8 @@
+{
+  "entryPoints": ["src"],
+  "entryPointStrategy": "expand",
+  "tsconfig": "tsconfig.json",
+  "out": "../docs-site/html/frontend",
+  "name": "RAG Diagnostic Lab Frontend",
+  "exclude": ["**/*.test.*", "**/*.spec.*"]
+}

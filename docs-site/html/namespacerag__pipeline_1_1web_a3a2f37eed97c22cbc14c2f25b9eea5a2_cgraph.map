@@ -1,0 +1,5 @@
+<map id="rag_pipeline.web.make_handler" name="rag_pipeline.web.make_handler">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,160,46"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1web.html#a922e72ad4fe5ca250dfbd1bfd3063319" title="Runs one query and returns (HTTP status, JSON response)." alt="" coords="208,5,351,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,23,194,25,189,26,160,28"/>
+</map>

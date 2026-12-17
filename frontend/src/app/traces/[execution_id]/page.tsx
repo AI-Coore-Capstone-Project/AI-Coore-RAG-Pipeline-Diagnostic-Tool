@@ -1,4 +1,12 @@
 "use client";
+/**
+ * Execution detail page.
+ *
+ * Displays captured pipeline stages, evidence artifacts, and diagnostic
+ * verdicts. Allows users to request diagnosis and inspect cited evidence.
+ *
+ * @module
+ */
 
 import Link from "next/link";
 import { useParams } from "next/navigation";
@@ -7,12 +15,27 @@ import ApiStatus from "@/components/ApiStatus";
 import PipelineGraph from "@/components/PipelineGraph";
 import { useApi } from "@/hooks/use-api";
 import type { Artifact, PipelineNode, TraceDetail } from "@/lib/api";
-
+/**
+ * Formats a pipeline node's runtime status and optional duration.
+ *
+ * @param node - Pipeline node to describe.
+ * @returns A readable status with duration in milliseconds when available.
+ */
 function stageStatus(node: PipelineNode) {
   const status = { completed: "Completed", failed: "Failed", not_used: "Not used" }[node.status];
   return `${status ?? "Unknown"}${node.duration_ms == null ? "" : ` · ${node.duration_ms.toFixed(2)} ms`}`;
 }
 
+/**
+ * Loads and displays an execution artifact.
+ *
+ * Shows its availability and content, or a loading or error message.
+ *
+ * @param props - Artifact inspector properties.
+ * @param props.executionId - Execution that owns the artifact.
+ * @param props.id - Artifact ID to retrieve.
+ * @returns The artifact inspection panel.
+ */
 function ArtifactInspector({ executionId, id }: { executionId: string; id: string }) {
   const result = useApi<Artifact>(`traces/${encodeURIComponent(executionId)}/artifacts/${encodeURIComponent(id)}`);
   return <article className="mt-4 rounded-lg border border-slate-700 bg-slate-950 p-4">
@@ -24,12 +47,25 @@ function ArtifactInspector({ executionId, id }: { executionId: string; id: strin
     </>}
   </article>;
 }
-
+/**
+ * Determines whether the trace should continue polling for diagnosis updates.
+ *
+ * @param trace - Current execution details.
+ * @returns True when diagnosis is queued or running, or when a flagged
+ * execution has not yet requested diagnosis.
+ */
 function diagnosisPending(trace: TraceDetail) {
   return ["queued", "running"].includes(trace.execution.diagnosis_state) ||
     (trace.execution.flagged && trace.execution.diagnosis_state === "not_requested");
 }
-
+/**
+ * Displays details for the execution identified by the URL.
+ *
+ * Supports stage selection, artifact inspection, diagnosis requests,
+ * and automatic updates while diagnosis is pending.
+ *
+ * @returns The execution detail page.
+ */
 export default function TraceDetailPage() {
   const { execution_id: executionId } = useParams<{ execution_id: string }>();
   const result = useApi<TraceDetail>(`traces/${encodeURIComponent(executionId)}`, {
@@ -37,7 +73,14 @@ export default function TraceDetailPage() {
   });
   const [requesting, setRequesting] = useState(false);
   const [requestError, setRequestError] = useState("");
-
+/**
+ * Requests diagnosis for the current execution.
+ *
+ * Prevents duplicate requests while submitting, refreshes the trace
+ * after success, and displays request errors.
+ *
+ * @returns A promise that resolves after the request handling finishes.
+ */
   async function requestDiagnosis() {
     if (requesting) return;
     setRequesting(true);
@@ -82,7 +125,14 @@ export default function TraceDetailPage() {
   const artifactIds = selectedNode?.artifact_ids ?? selectedStage?.artifact_ids ?? [];
   const activeArtifactId = selectedArtifactId ?? artifactIds[0];
   const showingCitation = selectedArtifactId != null && !artifactIds.includes(selectedArtifactId);
-
+/**
+ * Selects a diagnostic stage or observed pipeline node.
+ *
+ * Clears the artifact override so the selected stage's evidence is shown.
+ *
+ * @param next - Stage or node selection to activate.
+ * @returns Nothing.
+ */
   function selectStage(next: typeof selection) {
     setSelection(next);
     setSelectedArtifactId(null);

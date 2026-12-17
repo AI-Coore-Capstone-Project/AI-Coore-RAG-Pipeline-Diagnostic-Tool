@@ -1,0 +1,5 @@
+<map id="rag_diagnostic.judge.judge_prompt" name="rag_diagnostic.judge.judge_prompt">
+<area shape="rect" id="Node000001" title="Serialize exactly the artifact view delivered to the model." alt="" coords="5,5,181,46"/>
+<area shape="rect" id="Node000002" href="$namespacerag__diagnostic_1_1judge.html#a5ee06a157d95c0930aa399187d0aef59" title="Split long context into contiguous, verbatim spans whose IDs are array indices." alt="" coords="229,5,415,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,23,216,25,211,26,181,28"/>
+</map>

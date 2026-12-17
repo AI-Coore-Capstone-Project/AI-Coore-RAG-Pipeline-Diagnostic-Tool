@@ -1,3 +1,10 @@
+
+/**
+ * Provides charts for benchmark history, mechanism precision,
+ * and test outcome counts.
+ *
+ * @module
+ */
 import {
   Bar, BarChart, CartesianGrid, Cell, Legend, Line, LineChart, Pie, PieChart,
   ResponsiveContainer, Tooltip, XAxis, YAxis,
@@ -12,7 +19,14 @@ const violet = "#a78bfa";
 const slate = "#94a3b8";
 const grid = "#273449";
 const tooltip = { background: "#0f172a", borderColor: "#475569", color: "#e2e8f0", borderRadius: 8 };
-
+/**
+ * Plots overall, primary, and stage accuracy across benchmark runs.
+ * Includes only runs with a summary and reverses the supplied run order.
+ *
+ * @param props - Chart properties.
+ * @param props.runs - Benchmark runs to display.
+ * @returns A responsive line chart with percentage values and run details.
+ */
 export function HistoryChart({ runs }: { runs: AccuracyRun[] }) {
   const data = [...runs].reverse().map((run, index) => ({
     run: index + 1, date: dateLabel(run.created_at), model: run.summary?.model,
@@ -44,7 +58,17 @@ export function HistoryChart({ runs }: { runs: AccuracyRun[] }) {
     </ResponsiveContainer>
   );
 }
-
+/**
+ * Displays precision by failure mechanism using horizontal bars.
+ * Optionally includes a comparison run and dims unselected mechanisms.
+ *
+ * @param props - Chart properties.
+ * @param props.metrics - Mechanism metrics for the selected run.
+ * @param props.comparison - Optional metrics for a comparison run.
+ * @param props.selected - Selected mechanism, or an empty string.
+ * @param props.onSelect - Callback receiving a clicked mechanism's name.
+ * @returns A responsive precision chart.
+ */
 export function PrecisionChart({ metrics, comparison, selected, onSelect }: {
   metrics: Record<string, MechanismMetrics>;
   comparison?: Record<string, MechanismMetrics>;
@@ -79,7 +103,16 @@ export function PrecisionChart({ metrics, comparison, selected, onSelect }: {
     </ResponsiveContainer>
   );
 }
-
+/**
+ * Groups test cases by outcome and displays their counts.
+ * Allows selection through chart segments or outcome buttons.
+ *
+ * @param props - Chart properties.
+ * @param props.cases - Test cases to count by outcome.
+ * @param props.selected - Selected outcome, or an empty string.
+ * @param props.onSelect - Callback receiving the selected outcome.
+ * @returns A doughnut chart, total case count, and outcome buttons.
+ */
 export function OutcomeChart({ cases, selected, onSelect }: {
   cases: CaseResult[];
   selected: Outcome | "";

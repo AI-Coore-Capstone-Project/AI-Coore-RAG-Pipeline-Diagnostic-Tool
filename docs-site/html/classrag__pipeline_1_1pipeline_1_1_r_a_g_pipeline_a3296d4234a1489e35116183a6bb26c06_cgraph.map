@@ -1,0 +1,42 @@
+<map id="rag_pipeline.pipeline.RAGPipeline.run_with_trace" name="rag_pipeline.pipeline.RAGPipeline.run_with_trace">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,267,245,307"/>
+<area shape="rect" id="Node000002" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a7a92d5b1e33830b7fdd60186289e57b5" title=" " alt="" coords="293,274,560,300"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,285,280,286,275,288,246,289"/>
+<area shape="rect" id="Node000003" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a22311c6b0d8061ddd0a72a8dca3df50b" title="Execute once through the same hooks for CLI queries and diagnostic runs." alt="" coords="608,267,829,307"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="560,284,595,286,590,288,561,290"/>
+<area shape="rect" id="Node000004" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a3f4562a3daaa9a0b72347946a9a41dbb" title="Attach captured index observations to this query&#39;s OTLP trace." alt="" coords="905,5,1127,46"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="726,264,746,221,778,165,821,106,847,80,876,57,893,49,889,52,879,61,851,84,825,110,783,167,751,224,730,268"/>
+<area shape="rect" id="Node000005" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a21a48029237568aaeaa20d6dbd2a9d0b" title=" " alt="" coords="905,71,1127,111"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="732,264,789,194,830,155,876,122,893,116,888,119,879,127,833,159,793,198,736,268"/>
+<area shape="rect" id="Node000006" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#aa4b6fde88c880e65fd0a91fa66a75868" title=" " alt="" coords="877,136,1155,177"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="746,264,804,225,876,187,901,181,896,183,878,192,807,230,749,269"/>
+<area shape="rect" id="Node000007" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a4ccf7be60234f0d601d487cfd6fa4e86" title=" " alt="" coords="884,201,1148,242"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="814,264,908,245,903,247,815,269"/>
+<area shape="rect" id="Node000008" href="$classgemini__client_1_1_gemini_inference_engine.html#ac4c534bc70e62dd8e0722816058669c6" title=" " alt="" coords="918,267,1114,307"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="829,284,905,286,900,288,830,290"/>
+<area shape="rect" id="Node000013" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#af91062df1676edee3ae3c7bf08746de5" title=" " alt="" coords="880,356,1152,381"/>
+<area shape="poly" id="edge12_Node000003_Node000013" title=" " alt="" coords="796,305,954,350,948,351,796,311"/>
+<area shape="rect" id="Node000014" href="$classrag__diagnostic_1_1adapter_1_1_pipeline_adapter.html#a9524a891291633543578f39b23087e20" title="Optional deeper inspection search, kept separate from the original execution." alt="" coords="915,405,1117,446"/>
+<area shape="poly" id="edge14_Node000003_Node000014" title=" " alt="" coords="745,305,804,349,840,372,878,391,903,403,898,402,876,396,838,377,801,354,744,310"/>
+<area shape="rect" id="Node000015" href="$classrag__diagnostic_1_1adapters_1_1open__ragbench_1_1_open_r_a_g_bench_adapter.html#a9361abc701bdde0f11f7c653b4a84877" title="Optional deeper inspection search, kept separate from the original execution." alt="" coords="879,471,1153,511"/>
+<area shape="poly" id="edge15_Node000003_Node000015" title=" " alt="" coords="734,305,758,339,791,380,832,421,879,455,892,465,887,464,876,460,829,425,787,383,754,342,732,310"/>
+<area shape="rect" id="Node000016" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#ac4108703c3d1ee00d83eec207330bdbb" title=" " alt="" coords="884,536,1148,561"/>
+<area shape="poly" id="edge16_Node000003_Node000016" title=" " alt="" coords="729,305,749,352,780,411,824,471,850,498,879,521,889,529,884,528,876,525,846,502,820,475,776,414,744,355,726,310"/>
+<area shape="rect" id="Node000009" href="$classgemini__client_1_1_gemini_inference_engine.html#a718f4d0fc0ab768c28a1699bccf1f7f9" title=" " alt="" coords="1235,267,1431,307"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1114,284,1222,287,1217,287,1115,290"/>
+<area shape="rect" id="Node000010" href="$classgemini__client_1_1_gemini_inference_engine.html#a83bd4d4dc20a51ef302da176886b800a" title=" " alt="" coords="1524,233,1720,274"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1431,273,1510,266,1505,267,1432,278"/>
+<area shape="rect" id="Node000012" href="$classgemini__client_1_1_gemini_inference_engine.html#aa31b1d12ccacc78ca77b22658f8cd6c0" title=" " alt="" coords="1524,299,1720,339"/>
+<area shape="poly" id="edge11_Node000009_Node000012" title=" " alt="" coords="1431,295,1510,306,1505,307,1432,301"/>
+<area shape="rect" id="Node000011" href="$namespacegemini__client.html#adad8889ed60ec5a639526d5afb7db1c9" title=" " alt="" coords="1825,233,1957,274"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1720,251,1812,253,1807,254,1721,256"/>
+<area shape="poly" id="edge13_Node000013_Node000013" title=" " alt="" coords="967,354,958,347,964,337,983,331,1016,329,1053,332,1073,342,1067,341,1052,337,1016,334,984,336,967,341,963,346,972,356"/>
+<area shape="rect" id="Node000017" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#aed14621584fec9b2cbe9a21bb9c020d5" title="Run one embedding and vector lookup, using the requested probe cutoff." alt="" coords="1203,536,1463,561"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="1149,546,1190,548,1184,548,1149,551"/>
+<area shape="rect" id="Node000018" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#ab0406f0908ab650338b6ab25af0c71d1" title=" " alt="" coords="1511,495,1732,535"/>
+<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="1450,532,1493,530,1498,529,1450,538"/>
+<area shape="rect" id="Node000020" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#ace23860d01560da7f97ce60a3503de8d" title=" " alt="" coords="1511,560,1732,601"/>
+<area shape="poly" id="edge20_Node000017_Node000020" title=" " alt="" coords="1455,559,1498,566,1493,566,1455,564"/>
+<area shape="rect" id="Node000019" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a0c8fb8da938c52578eaa899dc524a752" title=" " alt="" coords="1780,495,2002,535"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="1733,512,1768,515,1762,515,1733,518"/>
+</map>
