@@ -1,0 +1,6 @@
+<map id="rag_pipeline.cli.main" name="rag_pipeline.cli.main">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,145,55"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="42,29,36,21,40,11,53,5,75,3,99,5,113,14,107,15,97,10,75,8,55,10,44,15,41,20,47,29"/>
+<area shape="rect" id="Node000002" href="$namespacerag__pipeline_1_1cli.html#aa18df78d98f6fe2579d63b7d52865aac" title=" " alt="" coords="193,29,347,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,40,180,42,175,42,145,45"/>
+</map>

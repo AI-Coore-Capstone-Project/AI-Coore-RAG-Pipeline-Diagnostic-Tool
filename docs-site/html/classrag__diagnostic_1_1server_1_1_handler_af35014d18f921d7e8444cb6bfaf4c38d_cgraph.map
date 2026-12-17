@@ -1,0 +1,6 @@
+<map id="rag_diagnostic.server.Handler.setup" name="rag_diagnostic.server.Handler.setup">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,234,55"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="79,29,72,21,76,11,93,5,120,3,150,5,166,15,161,15,148,11,119,8,94,10,80,15,77,20,84,29"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1otlp__store_1_1_store.html#a6509cbc1a329d954c236f4147bb4b87b" title=" " alt="" coords="282,22,441,62"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="234,40,269,42,263,42,234,45"/>
+</map>

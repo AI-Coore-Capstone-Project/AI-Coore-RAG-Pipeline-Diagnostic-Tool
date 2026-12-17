@@ -1,0 +1,31 @@
+<map id="rag_diagnostic.ui_api.UIReadModel.health" name="rag_diagnostic.ui_api.UIReadModel.health">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,215,198,255"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1accuracy__runs_1_1_accuracy_runs.html#acaeacfc1cbbf2d4f48e85a134a9f1bf2" title=" " alt="" coords="253,92,431,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,212,288,138,285,143,145,216"/>
+<area shape="rect" id="Node000006" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#a644d738347b4a4e3d8836cbce5803357" title=" " alt="" coords="246,243,438,283"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="197,244,233,249,228,251,199,249"/>
+<area shape="rect" id="Node000007" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#ab124f50c0c318530816cb160cbcc15b2" title=" " alt="" coords="496,185,688,226"/>
+<area shape="poly" id="edge12_Node000001_Node000007" title=" " alt="" coords="197,227,482,210,479,215,199,232"/>
+<area shape="rect" id="Node000011" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#a861ed75a0aa5b217838f3477ae1ba4ba" title=" " alt="" coords="246,383,438,423"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="133,253,301,372,297,375,132,258"/>
+<area shape="rect" id="Node000003" href="$classrag__diagnostic_1_1accuracy__runs_1_1_accuracy_runs.html#a27b32265f2c15e535e4b7b015db8ed09" title=" " alt="" coords="488,5,696,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="402,89,519,50,514,53,404,94"/>
+<area shape="rect" id="Node000004" href="$classrag__diagnostic_1_1accuracy__runs_1_1_accuracy_runs.html#a75262fa57f802fdefd34f32ecf71bbb0" title=" " alt="" coords="746,35,937,75"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="431,100,733,66,729,69,432,105"/>
+<area shape="rect" id="Node000005" href="$namespacerag__diagnostic_1_1accuracy__runs.html#a83fa2529aa069bea5f5157e10edebcac" title=" " alt="" coords="510,120,673,161"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="431,120,498,129,493,130,432,125"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="696,35,733,41,728,43,697,41"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="433,240,487,229,483,231,434,245"/>
+<area shape="rect" id="Node000008" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#aa3f42a231c2d7d83f3b18976fd9ecd49" title=" " alt="" coords="745,243,938,283"/>
+<area shape="poly" id="edge10_Node000006_Node000008" title=" " alt="" coords="438,260,732,262,728,264,439,266"/>
+<area shape="rect" id="Node000010" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#a3169a903b2341bbf0d7968064944db7e" title=" " alt="" coords="496,300,688,341"/>
+<area shape="poly" id="edge11_Node000006_Node000010" title=" " alt="" coords="433,281,488,295,482,296,434,287"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="683,224,737,238,732,239,683,229"/>
+<area shape="rect" id="Node000009" href="$namespacerag__diagnostic_1_1ui__api.html#ac299fb9e2584275ab4f14c647e64ffd4" title=" " alt="" coords="986,250,1194,276"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="938,260,973,263,967,263,938,266"/>
+<area shape="poly" id="edge14_Node000011_Node000008" title=" " alt="" coords="438,397,563,383,631,370,696,350,753,323,800,294,805,292,755,327,698,355,632,375,564,389,439,403"/>
+<area shape="rect" id="Node000012" href="$namespacerag__diagnostic_1_1ui__api.html#a1c42b7575037847fe51f4e849e2f2833" title=" " alt="" coords="486,416,697,441"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="438,410,473,416,468,416,438,415"/>
+<area shape="rect" id="Node000013" href="$classrag__diagnostic_1_1ui__api_1_1_u_i_read_model.html#aa379ab070344a5abbf3a580eb2645b24" title=" " alt="" coords="496,465,688,506"/>
+<area shape="poly" id="edge16_Node000011_Node000013" title=" " alt="" coords="401,421,487,451,509,461,504,460,485,456,400,427"/>
+</map>

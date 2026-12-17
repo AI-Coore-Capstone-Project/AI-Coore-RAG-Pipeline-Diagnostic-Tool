@@ -1,0 +1,5 @@
+<map id="rag_diagnostic.diagnostic_engine.DiagnosticEngine._bounded_judge_view" name="rag_diagnostic.diagnostic_engine.DiagnosticEngine._bounded_judge_view">
+<area shape="rect" id="Node000001" title="Bound only corpus text sent to the LLM; preserve full original trace in the report." alt="" coords="230,5,406,61"/>
+<area shape="rect" id="Node000002" href="$classrag__diagnostic_1_1diagnostic__engine_1_1_diagnostic_engine.html#a11bfaa537ad5ee3f9eb99b35441c17b3" title=" " alt="" coords="5,5,182,61"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,33,182,36,182,31,217,33"/>
+</map>

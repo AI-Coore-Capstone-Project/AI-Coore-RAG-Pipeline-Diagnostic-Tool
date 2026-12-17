@@ -1,0 +1,13 @@
+<map id="rag_pipeline.diagnostics._timestamp" name="rag_pipeline.diagnostics._timestamp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="642,39,807,79"/>
+<area shape="rect" id="Node000002" href="$classrag__pipeline_1_1diagnostics_1_1_pipeline_trace.html#ac47d08b485710102850a3db1a0afd879" title="Flag an already captured run for asynchronous diagnostic ingestion." alt="" coords="430,5,594,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="624,44,595,41,595,36,630,44"/>
+<area shape="rect" id="Node000003" href="$classrag__pipeline_1_1diagnostics_1_1_pipeline_trace.html#a31bfd8179f71b8fa05f27a01bfb46e48" title=" " alt="" coords="430,71,594,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="630,73,595,81,594,76,624,74"/>
+<area shape="rect" id="Node000004" href="$classrag__pipeline_1_1diagnostics_1_1_pipeline_trace.html#adc8e92012e732af231360c167408a8c6" title=" " alt="" coords="218,37,382,78"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="412,76,382,73,382,68,417,76"/>
+<area shape="rect" id="Node000006" href="$classrag__pipeline_1_1diagnostics_1_1_pipeline_trace.html#a58a2a8049ba9b434b70f95e940ee9c29" title="Publish a complete execution envelope to the standard JSONL stream." alt="" coords="218,103,382,143"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="417,105,383,113,382,108,412,106"/>
+<area shape="rect" id="Node000005" href="$classrag__pipeline_1_1diagnostics_1_1_pipeline_trace.html#a59701f89236c0f004f3a41feab8df48e" title=" " alt="" coords="5,37,170,78"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="200,58,171,60,170,55,205,57"/>
+</map>

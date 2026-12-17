@@ -1,0 +1,9 @@
+<map id="rag_diagnostic.telemetry._legacy_payload" name="rag_diagnostic.telemetry._legacy_payload">
+<area shape="rect" id="Node000001" title=" " alt="" coords="498,39,663,79"/>
+<area shape="rect" id="Node000002" href="$namespacerag__diagnostic_1_1telemetry.html#abd87a1a2879f5b70aa2beabd1f583dff" title=" " alt="" coords="243,39,450,79"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="480,59,451,62,450,56,485,59"/>
+<area shape="rect" id="Node000003" href="$namespacerag__diagnostic_1_1telemetry.html#a12d856479a30c8d42a67fb311f645a18" title=" " alt="" coords="7,5,193,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="224,43,194,41,193,36,229,42"/>
+<area shape="rect" id="Node000004" href="$namespacerag__diagnostic_1_1telemetry.html#abe1ae2acc4f9799abcbbffdc87803228" title=" " alt="" coords="5,71,195,111"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="224,75,195,81,195,76,230,74"/>
+</map>

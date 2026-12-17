@@ -1,0 +1,11 @@
+<map id="gemini_client.GeminiInferenceEngine.generate" name="gemini_client.GeminiInferenceEngine.generate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="880,27,1077,68"/>
+<area shape="rect" id="Node000002" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a22311c6b0d8061ddd0a72a8dca3df50b" title="Execute once through the same hooks for CLI queries and diagnostic runs." alt="" coords="611,27,832,68"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="862,48,833,50,833,45,867,47"/>
+<area shape="rect" id="Node000003" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a7a92d5b1e33830b7fdd60186289e57b5" title=" " alt="" coords="296,35,563,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="592,48,563,50,563,45,598,47"/>
+<area shape="rect" id="Node000004" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#aa39e588d9f647bddc886eb8bfcc176d5" title=" " alt="" coords="5,5,248,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="277,33,248,33,248,27,283,33"/>
+<area shape="rect" id="Node000005" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a3296d4234a1489e35116183a6bb26c06" title=" " alt="" coords="7,55,246,96"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="277,62,247,67,246,62,282,61"/>
+</map>

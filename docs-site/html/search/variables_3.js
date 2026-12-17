@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['cache_5fpath_0',['cache_path',['../classrag__diagnostic_1_1judge_1_1_l_l_m_judge.html#ad5b33f24b7624ed87bebf0aa5e7c261f',1,'rag_diagnostic::judge::LLMJudge']]],
+  ['candidates_1',['candidates',['../classrag__diagnostic_1_1trace_1_1_query_trace.html#a487628c1b48df9b382be2487b8f4a1fe',1,'rag_diagnostic::trace::QueryTrace']]],
+  ['case_5fcount_2',['case_count',['../classrag__diagnostic_1_1accuracy__runs_1_1_accuracy_runs.html#ab2736635e0b7d43e09b98c6c889095e3',1,'rag_diagnostic::accuracy_runs::AccuracyRuns']]],
+  ['case_5ffields_3',['CASE_FIELDS',['../namespacerag__diagnostic_1_1accuracy__runs.html#a357986c8841e0cb7e00b1dc92622c6bf',1,'rag_diagnostic::accuracy_runs']]],
+  ['chunk_5fid_4',['chunk_id',['../classrag__pipeline_1_1pipeline_1_1_search_result.html#a8b9baecb79efff2a7f38ad1696c6ee64',1,'rag_pipeline::pipeline::SearchResult']]],
+  ['chunk_5fids_5',['chunk_ids',['../classrag__diagnostic_1_1trace_1_1_context.html#aa2d1af64a60196c24e91e84ea8a6546b',1,'rag_diagnostic::trace::Context']]],
+  ['citation_6',['CITATION',['../namespacerag__diagnostic_1_1mechanisms.html#af3566698befdc211b363e32fb0cedfd8',1,'rag_diagnostic::mechanisms']]],
+  ['code_7',['code',['../classgemini__client_1_1_gemini_a_p_i_error.html#aec8bd8e762baf5d7f4dc5a4bb9b93bb0',1,'gemini_client.GeminiAPIError.code'],['../classrag__diagnostic_1_1server_1_1_request_error.html#a52de423234813c5786c68ed60b265589',1,'rag_diagnostic.server.RequestError.code']]],
+  ['code_5frevision_8',['code_revision',['../classrag__diagnostic_1_1runlog_1_1_run_record.html#aa978c7b1546871c6f2d19fa9c63b763a',1,'rag_diagnostic::runlog::RunRecord']]],
+  ['command_9',['command',['../classrag__diagnostic_1_1server_1_1_handler.html#a3574d88335d250a931e5a7f60c69df10',1,'rag_diagnostic::server::Handler']]],
+  ['comparison_5fcitations_10',['COMPARISON_CITATIONS',['../namespacerag__diagnostic_1_1stage__diagnosis.html#ab3d3c0b39ef4c399fe71cac607522946',1,'rag_diagnostic::stage_diagnosis']]],
+  ['completion_5fstatus_11',['completion_status',['../classrag__diagnostic_1_1judge_1_1_judge_response.html#a57d2007ede7619de0bbf85fd48910070',1,'rag_diagnostic::judge::JudgeResponse']]],
+  ['config_12',['config',['../classrag__diagnostic_1_1accuracy__runs_1_1_accuracy_runs.html#af5da8bdb8b938101da772ccaae2f4765',1,'rag_diagnostic.accuracy_runs.AccuracyRuns.config'],['../classrag__diagnostic_1_1diagnose_1_1_diagnoser.html#afd39cdbf45612139bb1898fa62ec550b',1,'rag_diagnostic.diagnose.Diagnoser.config'],['../classrag__diagnostic_1_1diagnostic__engine_1_1_diagnostic_engine.html#a82ede2d70771a00d48633ce9c2392eee',1,'rag_diagnostic.diagnostic_engine.DiagnosticEngine.config'],['../classrag__diagnostic_1_1diagnostic__jobs_1_1_diagnostic_worker.html#a9310a0b087e8571886dc773d54dbc0cb',1,'rag_diagnostic.diagnostic_jobs.DiagnosticWorker.config'],['../classrag__diagnostic_1_1runlog_1_1_run_record.html#ad4300adac149ab1f4fdd715a762f7623',1,'rag_diagnostic.runlog.RunRecord.config']]],
+  ['context_5fk_13',['context_k',['../classrag__diagnostic_1_1adapter_1_1_pipeline_adapter.html#a916c9ef7c101e37f99f84d67814625ec',1,'rag_diagnostic::adapter::PipelineAdapter']]],
+  ['contract_5fpath_14',['CONTRACT_PATH',['../namespacerag__diagnostic_1_1server.html#a158c3bade6b796cf61d5d7708fb69cbb',1,'rag_diagnostic::server']]],
+  ['contract_5fversion_15',['CONTRACT_VERSION',['../namespacerag__otel__adapter.html#a6ef0c1d9d6b57dad2e21f667d6d0d063',1,'rag_otel_adapter']]],
+  ['corpus_5fbudget_5fchars_16',['corpus_budget_chars',['../classrag__diagnostic_1_1config_1_1_diagnostic_config.html#afaf16cb47e67be03f4704ea46ddf5a3d',1,'rag_diagnostic::config::DiagnosticConfig']]],
+  ['corpus_5fdir_17',['corpus_dir',['../classrag__pipeline_1_1corpus_1_1_open_r_a_g_bench_loader.html#a7d20d551294563e299bb0bfd8746277e',1,'rag_pipeline::corpus::OpenRAGBenchLoader']]],
+  ['credentials_18',['credentials',['../classrag__diagnostic_1_1server_1_1_diagnostic_server.html#a3aba0a85c5b6705e32a9d38006679008',1,'rag_diagnostic::server::DiagnosticServer']]],
+  ['criteria_19',['CRITERIA',['../namespacerag__diagnostic_1_1mechanisms.html#a5f728be4ec1ee870e79098449fcd7104',1,'rag_diagnostic::mechanisms']]]
+];

@@ -1,0 +1,7 @@
+<map id="rag_diagnostic.adapter.PipelineAdapter" name="rag_diagnostic.adapter.PipelineAdapter">
+<area shape="rect" id="Node000001" title=" " alt="" coords="18,79,220,120"/>
+<area shape="rect" id="Node000003" href="$classrag__diagnostic_1_1adapters_1_1open__ragbench_1_1_open_r_a_g_bench_adapter.html" title=" " alt="" coords="5,168,233,208"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="121,133,121,168,117,166,117,137"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="94,5,144,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,44,122,79,116,78,118,49"/>
+</map>

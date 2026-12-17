@@ -1,0 +1,5 @@
+<map id="rag_pipeline.pipeline.RAGPipeline._reset_collection" name="rag_pipeline.pipeline.RAGPipeline._reset_collection">
+<area shape="rect" id="Node000001" title=" " alt="" coords="306,5,527,46"/>
+<area shape="rect" id="Node000002" href="$classrag__pipeline_1_1pipeline_1_1_r_a_g_pipeline.html#a238e28cf6303d01ea4995cf3f46948b9" title="Build an index, optionally applying a controlled boundary inside a document." alt="" coords="5,13,258,38"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="287,26,258,28,258,23,293,26"/>
+</map>

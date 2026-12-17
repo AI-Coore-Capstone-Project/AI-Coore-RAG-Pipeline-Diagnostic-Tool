@@ -1,0 +1,100 @@
+<!DOCTYPE html><html class="default" lang="en" data-base="./"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>RAG Diagnostic Lab Frontend</title><meta name="description" content="Documentation for RAG Diagnostic Lab Frontend"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/style.css"/><link rel="stylesheet" href="assets/highlight.css"/><script defer src="assets/main.js"></script><script async src="assets/icons.js" id="tsd-icons-script"></script><script async src="assets/search.js" id="tsd-search-script"></script><script async src="assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="index.html" class="title">RAG Diagnostic Lab Frontend</a>
+<div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
+<ul role="listbox" id="tsd-search-results"></ul>
+<div id="tsd-search-status" aria-live="polite" aria-atomic="true">
+<div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg></a></div></header>
+<div class="container container-main">
+<div class="col-content">
+<div class="tsd-page-title">
+<h1>RAG Diagnostic Lab Frontend</h1></div>
+<div class="tsd-panel tsd-typography"><h1 id="diagnostic-frontend" class="tsd-anchor-link">Diagnostic frontend<a href="#diagnostic-frontend" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<p>Use Node.js 22.18+ and Python 3.10–3.13.</p>
+<p>Next.js renders applications, health metrics, executions, captured artifacts,
+and span timings from the Python diagnostic server. Browser requests go through
+<code>src/app/api/</code>; <code>src/lib/backend.ts</code> adds the registry token server-side.</p>
+<p>From the repository root:</p>
+<pre><code class="bash"><span class="hl-0">python</span><span class="hl-1"> </span><span class="hl-2">-m</span><span class="hl-1"> </span><span class="hl-3">pip</span><span class="hl-1"> </span><span class="hl-3">install</span><span class="hl-1"> </span><span class="hl-2">-e</span><span class="hl-1"> </span><span class="hl-3">&#39;.[dev,server]&#39;</span><br/><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">--prefix</span><span class="hl-1"> </span><span class="hl-3">frontend</span><span class="hl-1"> </span><span class="hl-3">ci</span><br/><span class="hl-0">python</span><span class="hl-1"> </span><span class="hl-3">scripts/dev.py</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Open <a href="http://127.0.0.1:3000">http://127.0.0.1:3000</a>. The launcher creates an ephemeral local admin token
+and shares it between the two servers. If the default ports are occupied, use
+<code>python scripts/dev.py --backend-port 14318 --frontend-port 13000</code>. Registry and telemetry persist in
+<code>data/otlp/</code>. Stop both servers with Ctrl+C. No Gemini key is needed to inspect
+telemetry or register an application.</p>
+<h2 id="running-the-servers-separately" class="tsd-anchor-link">Running the servers separately<a href="#running-the-servers-separately" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Set a URL-safe token of 32–256 characters on both servers. For example, generate
+one with <code>python -c 'import secrets; print(secrets.token_urlsafe(32))'</code>.</p>
+<p>Backend, from the repository root:</p>
+<pre><code class="bash"><span class="hl-2">export</span><span class="hl-1"> </span><span class="hl-4">RAG_DIAGNOSTIC_REGISTRY_TOKENS</span><span class="hl-1">=</span><span class="hl-3">&#39;{&quot;local&quot;:{&quot;admin&quot;:&quot;YOUR_GENERATED_TOKEN&quot;}}&#39;</span><br/><span class="hl-0">rag-diagnostic-server</span><span class="hl-1"> </span><span class="hl-2">--public-url</span><span class="hl-1"> </span><span class="hl-3">http://127.0.0.1:4318</span>
+</code><button type="button">Copy</button></pre>
+
+<p>Frontend: copy <code>.env.example</code> to <code>.env.local</code> in this directory and replace
+<code>RAG_REGISTRY_TOKEN</code> with that same token, then run:</p>
+<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-3">run</span><span class="hl-1"> </span><span class="hl-3">dev</span><span class="hl-1"> </span><span class="hl-2">--</span><span class="hl-1"> </span><span class="hl-2">--hostname</span><span class="hl-1"> </span><span class="hl-5">127.0.0.1</span>
+</code><button type="button">Copy</button></pre>
+
+<p><code>RAG_API_BASE_URL</code> defaults to <code>http://127.0.0.1:4318</code>. These environment
+variables are server-only; never prefix the registry token with <code>NEXT_PUBLIC_</code>.
+This is a local admin console: keep the frontend on loopback. A remote deployment
+needs user authentication before exposing the server's registry credential.</p>
+<h2 id="receiving-real-telemetry" class="tsd-anchor-link">Receiving real telemetry<a href="#receiving-real-telemetry" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>Use <strong>Connect application</strong>, save the returned exporter settings on your RAG
+service, and instrument it according to the returned span contract. Enable
+content capture on that service to inspect inputs and outputs. After sending a
+query, refresh the dashboard or trace explorer. Registration alone does not
+produce traces. See <a href="../docs/client-otlp-onboarding.md">client onboarding</a>.</p>
+<p>Flagged executions automatically enter a durable diagnostic queue after the
+trace assembly window. Previously received flagged traces are picked up on backend
+restart too. Set <code>GEMINI_API_KEY</code> in the diagnostic backend's environment or root
+<code>.env</code>; the worker uses the existing stage diagnostic engine and captured evidence.
+A judge request can consume API quota. The original RAG query is never replayed.</p>
+<p>The trace detail view polls queued/running diagnoses and displays validated
+technical mechanisms, supporting citations, and all mechanism checks. Missing
+query content produces <code>insufficient_evidence</code> with capture instructions; provider
+errors produce <code>failed</code> with a retry action. Use <strong>Run diagnosis</strong> for an unflagged
+trace, or <strong>Retry diagnosis</strong> after fixing an error. Completed diagnoses are
+idempotent and are not repeated by refreshes or repeated requests.</p>
+<p><code>rag-diagnostic-server --no-auto-diagnose</code> disables automatic scheduling while
+retaining explicit requests. Use <code>--diagnostic-config configs/diagnostic.json</code> to
+choose stage judge settings. Benchmark examples and simulated states are not
+displayed. Replay remains unavailable. The span inspector lists up to 100 executions;
+individual trace pages always link to the requested execution's spans.</p>
+<h2 id="structure-and-checks" class="tsd-anchor-link">Structure and checks<a href="#structure-and-checks" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<ul>
+<li><code>src/app/</code>: routes and thin server handlers.</li>
+<li><code>src/features/traces/</code>: execution explorer and span inspector.</li>
+<li><code>src/components/</code>: shared graph and status views.</li>
+<li><code>src/hooks/</code>: cancellable API loading.</li>
+<li><code>src/lib/</code>: API types, browser client, and server gateway.</li>
+<li><code>../docs/ui-api.schema.json</code>: shared API contract; examples stay in <code>docs/</code>.</li>
+</ul>
+<pre><code class="bash"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-3">run</span><span class="hl-1"> </span><span class="hl-3">lint</span><br/><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-3">test</span><br/><span class="hl-0">npx</span><span class="hl-1"> </span><span class="hl-3">tsc</span><span class="hl-1"> </span><span class="hl-2">--noEmit</span><br/><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-3">run</span><span class="hl-1"> </span><span class="hl-3">build</span>
+</code><button type="button">Copy</button></pre>
+
+</div></div>
+<div class="col-sidebar">
+<div class="page-menu">
+<div class="tsd-navigation settings">
+<details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>Settings</h3></summary>
+<div class="tsd-accordion-details">
+<div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span>
+<ul id="tsd-filter-options">
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-protected" name="protected"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Protected</span></label></li>
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li>
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-external" name="external"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>External</span></label></li></ul></div>
+<div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div>
+<details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>On This Page</h3></summary>
+<div class="tsd-accordion-details"><a href="#diagnostic-frontend"><span>Diagnostic frontend</span></a>
+<ul>
+<li><a href="#running-the-servers-separately"><span>Running the servers separately</span></a></li>
+<li><a href="#receiving-real-telemetry"><span>Receiving real telemetry</span></a></li>
+<li><a href="#structure-and-checks"><span>Structure and checks</span></a></li></ul></div></details></div>
+<div class="site-menu">
+<nav class="tsd-navigation"><a href="modules.html">RAG Diagnostic Lab Frontend</a>
+<ul class="tsd-small-nested-navigation" id="tsd-nav-container">
+<li>Loading...</li></ul></nav></div></div></div><footer>
+<p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
+<div class="overlay"></div></body></html>

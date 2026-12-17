@@ -1,0 +1,9 @@
+<map id="rag_diagnostic.stage_diagnosis.technical_check" name="rag_diagnostic.stage_diagnosis.technical_check">
+<area shape="rect" id="Node000001" title="Verify observable prerequisites." alt="" coords="5,71,187,111"/>
+<area shape="rect" id="Node000002" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a42b7fa7b79cf9d0cbb7d47e8cf3e117a" title=" " alt="" coords="264,5,405,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,68,251,48,246,50,173,73"/>
+<area shape="rect" id="Node000003" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a0d2ef764f63abacea35b671e7ec15b40" title=" " alt="" coords="235,71,434,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,88,222,90,216,92,188,94"/>
+<area shape="rect" id="Node000004" href="$namespacerag__diagnostic_1_1stage__diagnosis.html#a24d1648e26305b54754dcd4d09d0ab46" title=" " alt="" coords="264,136,405,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="173,109,251,132,246,134,172,115"/>
+</map>

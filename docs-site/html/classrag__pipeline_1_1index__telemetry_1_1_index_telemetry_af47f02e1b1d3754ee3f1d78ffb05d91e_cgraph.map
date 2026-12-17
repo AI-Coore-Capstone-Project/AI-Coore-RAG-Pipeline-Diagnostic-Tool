@@ -1,0 +1,10 @@
+<map id="rag_pipeline.index_telemetry.IndexTelemetry.complete" name="rag_pipeline.index_telemetry.IndexTelemetry.complete">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,61,234,102"/>
+<area shape="rect" id="Node000002" href="$classrag__pipeline_1_1index__telemetry_1_1_index_telemetry.html#a1612f4cbc944404022801a7a4ac4d862" title=" " alt="" coords="282,5,457,61"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,58,269,52,264,54,230,63"/>
+<area shape="rect" id="Node000004" href="$namespacerag__pipeline_1_1index__telemetry.html#a09576d4ff326c55d3d17c016a265ff72" title=" " alt="" coords="304,109,434,150"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="229,99,291,114,286,114,229,105"/>
+<area shape="rect" id="Node000003" href="$namespacerag__pipeline_1_1index__telemetry.html#a6c55fea0188245c5188432d18fb78cf7" title=" " alt="" coords="505,13,630,54"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="457,31,492,33,487,34,458,36"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="332,107,330,99,336,90,349,84,369,82,391,85,405,94,400,93,389,90,369,87,351,89,339,94,335,100,336,110"/>
+</map>
