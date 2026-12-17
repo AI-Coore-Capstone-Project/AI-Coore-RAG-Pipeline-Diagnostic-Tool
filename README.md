@@ -389,3 +389,8 @@ Use `--prepare-only` to inspect the 163 captured executions before inference,
 `--mechanism OUTPUT_FORMAT_VIOLATION` to run its ten cases, and `--resume` to retry
 failed diagnoses. The runner spaces Gemini API attempts at least seven seconds
 apart by default. See [mechanism cases and scoring](docs/mechanism-benchmark.md).
+
+##  Documentation
+
+- [Backend documentation (Doxygen)](https://ai-coore-capstone-project.github.io/AI-Coore-RAG-Pipeline-Diagnostic-Tool/docs-site/html/)
+- [Frontend documentation (TypeDoc)](https://ai-coore-capstone-project.github.io/AI-Coore-RAG-Pipeline-Diagnostic-Tool/docs-site/html/frontend/)
