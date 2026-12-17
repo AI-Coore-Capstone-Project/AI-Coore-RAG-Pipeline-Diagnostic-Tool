@@ -306,7 +306,7 @@ All cases are validated before output is staged. Each run requires a new output
 directory; regenerate into a different directory with the same manifest and
 clean input to get identical corpus content and registry bytes. To test another
 fault on the same document, create a separate manifest/run.
-
+````bash
 python -m pytest
 
 ````
